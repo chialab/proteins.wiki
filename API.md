@@ -7,13 +7,17 @@
 -   [off](#off)
 -   [trigger](#trigger)
 -   [Factory](#factory)
+    -   [PRIVATE_SYM](#private_sym)
     -   [CONFIG_SYM](#config_sym)
+    -   [CONTEXT_SYM](#context_sym)
+    -   [INJECTIONS_SYM](#injections_sym)
+    -   [BaseMixin](#basemixin)
     -   [ObservableMixin](#observablemixin)
     -   [InjectableMixin](#injectablemixin)
+    -   [Base](#base)
     -   [Observable](#observable)
-    -   [BaseFactory](#basefactory)
+    -   [Configurable](#configurable)
     -   [Factory](#factory-1)
--   [internal](#internal)
 -   [keypath](#keypath)
     -   [get](#get)
     -   [set](#set)
@@ -24,7 +28,10 @@
     -   [del](#del)
 -   [merge](#merge)
 -   [mix](#mix)
--   [symbolic](#symbolic)
+-   [get](#get-1)
+-   [set](#set-1)
+-   [has](#has-1)
+-   [destroy](#destroy)
 -   [isFunction](#isfunction)
 -   [isString](#isstring)
 -   [isNumber](#isnumber)
@@ -87,9 +94,29 @@ Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refe
 A set of classes with super powers.
 For direct or extended use.
 
+### PRIVATE_SYM
+
+Symbol for Factory private fields.
+
 ### CONFIG_SYM
 
 Symbol for Factory configuration.
+
+### CONTEXT_SYM
+
+Symbol for Factory context.
+
+### INJECTIONS_SYM
+
+Symbol for Factory injections.
+
+### BaseMixin
+
+Factory base mixin.
+
+**Parameters**
+
+-   `SuperClass`  
 
 ### ObservableMixin
 
@@ -107,27 +134,21 @@ Mixin for other multiple injections.
 
 -   `SuperClass`  
 
+### Base
+
+**Extends mix().with(BaseMixin)**
+
 ### Observable
 
 **Extends Base**
 
-### BaseFactory
+### Configurable
 
 **Extends Observable**
 
 ### Factory
 
-**Extends BaseFactory**
-
-## internal
-
-Return a private namespace for an object using [symbolic](./symbolic) getter/setter.
-
-**Parameters**
-
--   `object` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** The namespace scope.
-
-Returns **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** The namespace for the given scope.
+**Extends Configurable**
 
 ## keypath
 
@@ -277,15 +298,43 @@ Inspired by Justin Fagnani (<https://github.com/justinfagnani>).
 
 Returns **MixinScope** A MixinScope instance.
 
-## symbolic
+## get
 
-Return a symbolic property getter/setter.
+Get Symbolic property of an object.
 
 **Parameters**
 
--   `property` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The symbolic property name.
+-   `object` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** The scope of the property
 
-Returns **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** The property getter/setter.
+Returns **any** The scope property value
+
+## set
+
+Set Symbolic property of an object.
+
+**Parameters**
+
+-   `object` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** The scope of the property
+-   `data`  
+-   `The` **any** data to set
+
+## has
+
+Check if an object has a Symbolic definition.
+
+**Parameters**
+
+-   `object` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** The scope to check if it has the symbol
+
+Returns **[boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** The scope has the symbol or not
+
+## destroy
+
+Block Symbolic definition on object
+
+**Parameters**
+
+-   `object` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** The scope of the internal symbol to destroy
 
 ## isFunction
 
