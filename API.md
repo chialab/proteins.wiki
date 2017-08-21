@@ -7,14 +7,12 @@
 -   [off](#off)
 -   [trigger](#trigger)
 -   [Factory](#factory)
-    -   [PRIVATE_SYM](#private_sym)
     -   [CONFIG_SYM](#config_sym)
+    -   [LISTENERS_SYM](#listeners_sym)
     -   [CONTEXT_SYM](#context_sym)
     -   [INJECTIONS_SYM](#injections_sym)
-    -   [BaseMixin](#basemixin)
     -   [ObservableMixin](#observablemixin)
     -   [InjectableMixin](#injectablemixin)
-    -   [Base](#base)
     -   [Observable](#observable)
     -   [Configurable](#configurable)
     -   [Factory](#factory-1)
@@ -94,13 +92,13 @@ Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refe
 A set of classes with super powers.
 For direct or extended use.
 
-### PRIVATE_SYM
-
-Symbol for Factory private fields.
-
 ### CONFIG_SYM
 
 Symbol for Factory configuration.
+
+### LISTENERS_SYM
+
+Symbol for Factory listeners.
 
 ### CONTEXT_SYM
 
@@ -109,14 +107,6 @@ Symbol for Factory context.
 ### INJECTIONS_SYM
 
 Symbol for Factory injections.
-
-### BaseMixin
-
-Factory base mixin.
-
-**Parameters**
-
--   `SuperClass`  
 
 ### ObservableMixin
 
@@ -133,10 +123,6 @@ Mixin for other multiple injections.
 **Parameters**
 
 -   `SuperClass`  
-
-### Base
-
-**Extends mix().with(BaseMixin)**
 
 ### Observable
 
