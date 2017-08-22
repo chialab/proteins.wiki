@@ -26,9 +26,12 @@
     -   [del](#del)
 -   [merge](#merge)
 -   [mix](#mix)
+    -   [MixinScope](#mixinscope)
+        -   [with](#with)
+        -   [has](#has-1)
 -   [get](#get-1)
 -   [set](#set-1)
--   [has](#has-1)
+-   [has](#has-2)
 -   [destroy](#destroy)
 -   [isFunction](#isfunction)
 -   [isString](#isstring)
@@ -283,6 +286,34 @@ Inspired by Justin Fagnani (<https://github.com/justinfagnani>).
 -   `SuperClass` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** The class to extend.
 
 Returns **MixinScope** A MixinScope instance.
+
+### MixinScope
+
+A Mixin helper class.
+
+**Parameters**
+
+-   `superclass`  
+
+#### with
+
+Mix the super class with a list of mixins.
+
+**Parameters**
+
+-   `mixins` **...[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** _N_ mixin functions.
+
+Returns **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** The extended class.
+
+#### has
+
+Check if the SuperClass has been already mixed with a mixin function.
+
+**Parameters**
+
+-   `mixin` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** The mixin function.
+
+Returns **[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
 
 ## get
 
