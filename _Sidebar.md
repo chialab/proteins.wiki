@@ -1,4 +1,5 @@
 * [Home](home)
+* [Getting started](getting-started)
 * [API reference](api)
 ---
 **Tutorials**
