@@ -25,6 +25,7 @@
     -   [empty](#empty)
     -   [del](#del)
 -   [merge](#merge)
+    -   [config](#config)
 -   [mix](#mix)
     -   [MixinScope](#mixinscope)
         -   [with](#with)
@@ -270,11 +271,22 @@ Merge two objects into a new one.
 
 **Parameters**
 
--   `obj1` **([Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) \| [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array))** The initial object.
--   `obj2` **([Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) \| [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array))** The object to merge.
--   `options` **MergeOptions** Merge options.
+-   `objects` **...([Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) \| [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array))** The objects to merge.
 
 Returns **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** The merged object.
+
+### config
+
+Create a new Merge function with passed options.
+
+**Parameters**
+
+-   `options` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** Merge options.
+    -   `options.mergeObjects` **[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** Should merge objects keys.
+    -   `options.joinArrays` **[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** Should join arrays instead of update keys.
+    -   `options.strictMerge` **[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** Should merge only keys which already are in the first object.
+
+Returns **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** The new merge function.
 
 ## mix
 
