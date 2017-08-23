@@ -39,7 +39,6 @@
         -   [with](#with)
         -   [has](#has-1)
 -   [Symbolic](#symbolic)
-    -   [has](#has-2)
 -   [isFunction](#isfunction)
 -   [isString](#isstring)
 -   [isNumber](#isnumber)
@@ -64,7 +63,7 @@
         -   [values](#values)
         -   [entries](#entries)
         -   [get](#get-1)
-        -   [has](#has-3)
+        -   [has](#has-2)
         -   [set](#set-1)
         -   [delete](#delete)
         -   [sort](#sort)
@@ -443,16 +442,6 @@ Create a getter/setter for symbolic objects's properties.
 **Parameters**
 
 -   `property`  
-
-### has
-
-Check if an object has a Symbolic definition.
-
-**Parameters**
-
--   `object` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** The scope to check if it has the symbol
-
-Returns **[boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** The scope has the symbol or not
 
 ## isFunction
 
