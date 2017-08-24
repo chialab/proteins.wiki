@@ -2,6 +2,6 @@
 
 It is a set of tools for libraries and frameworks developers, a *primer* for just starting to code some beauty without to waste time in "rewrite" the wheel.
 
-It also cares about your (and your users') bandwidth: no dependencies and less than 5kb bundled and gzipped
+It also cares about your (and your users') bandwidth: no dependencies and less than 5kb bundled and gzipped.
 
-Proteins is written using pure JavaScript (no DOM assumption) so it works (🤞) everywhere (Node environments, evergreen browsers, NativeScript, Electron...) and it is ES6+ ready.
+Proteins is written using pure ES6 JavaScript, whithout DOM assumptions, so it works (🤞) everywhere: Node environments, evergreen browsers, NativeScript, Electron.
