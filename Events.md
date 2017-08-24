@@ -13,7 +13,7 @@ import { on, trigger } from '@chialab/proteins';
 import { on, trigger } from '@chialab/proteins/src/events.js';
 ```
 
-## Listen and trigger events
+### Listen and trigger events
 
 ```js
 on(window, 'change', (timestamp) => {
@@ -23,7 +23,7 @@ on(window, 'change', (timestamp) => {
 trigger(window, 'change', Date.now());
 ```
 
-## Remove a specific listener
+### Remove a specific listener
 
 The simplest way to remove a listener from an object is to use the `off` method:
 
@@ -57,7 +57,7 @@ listenerDestroyer();
 trigger(window, 'change', Date.now());
 ```
 
-## Remove multiple (or all) listeners
+### Remove multiple (or all) listeners
 
 You can quickly remove bunch of events too, using less parameters for the `off` function:
 
@@ -68,4 +68,42 @@ off(window, 'change', callback);
 off(window, 'change');
 // remove all listeners from window
 off(window);
+```
+
+## The `ObservableMixin` and the `Observable` class
+
+Proteins does not only provide the event feature, but extends it to classes, in order to add listeners directly to object instances. The built-in `Observable` class provides `on`, `off` and `trigger` methods bound with its prototype:
+
+```js
+import { Observable } from '@chialab/proteins';
+
+class Shelf extends Observable {
+    constructor() {
+        super();
+        this.books = [];
+    }
+    addBook(book) {
+        this.books.push(book);
+        this.trigger('added');
+    }
+}
+
+let shelf = new Shelf();
+
+shelf.on('added', () => {
+    // render shelf
+});
+```
+
+If you already have a class (maybe from another library), but you want to add Proteins' events feature, you can  use the mixin:
+```js
+import { mix, ObservableMixin } from '@chialab/proteins';
+
+const Chart = mix(MyChartClass).with(ObservableMixin);
+
+let chart = new Chart();
+
+chart.on('data', () => {
+    // render chart
+});
 ```
