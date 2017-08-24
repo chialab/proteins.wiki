@@ -21,6 +21,8 @@
         -   [config](#config)
         -   [destroy](#destroy-1)
     -   [InjectableMixin](#injectablemixin)
+        -   [inject](#inject)
+        -   [destroy](#destroy-2)
     -   [Observable](#observable)
     -   [Configurable](#configurable)
     -   [Factory](#factory-1)
@@ -49,7 +51,6 @@
 -   [isArray](#isarray)
 -   [isFalsy](#isfalsy)
 -   [Url](#url)
-    -   [UrlProperties](#urlproperties)
     -   [parse](#parse)
     -   [serialize](#serialize)
     -   [unserialize](#unserialize)
@@ -157,8 +158,8 @@ Remove an event(s) listener(s).
 
 **Parameters**
 
--   `name` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** ? The event name.
--   `callback` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** ? The optional callback to remove.
+-   `name` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)?** The event name.
+-   `callback` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)?** The optional callback to remove.
 
 #### trigger
 
@@ -189,9 +190,9 @@ Unlisten event(s) from another object(s).
 
 **Parameters**
 
--   `obj` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** ? The object to unlisten.
--   `name` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** ? The event name.
--   `callback` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** ? The callback to exec for the event.
+-   `obj` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)?** The object to unlisten.
+-   `name` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)?** The event name.
+-   `callback` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)?** The callback to exec for the event.
 
 Returns **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** A listener destroyer.
 
@@ -206,7 +207,7 @@ Configurable mixin.
 **Parameters**
 
 -   `SuperClass`  
--   `config` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** ? The instance configuration object.
+-   `config` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)?** The instance configuration object.
 
 #### defaultConfig
 
@@ -220,7 +221,7 @@ Update instance configuration.
 
 -   `config` **([Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) \| [string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String))** The configuration to update (or the path of the configuration property).
 -   `args` **...any** 
--   `value` **any** ? The value to update for the given config name.
+-   `value` **any?** The value to update for the given config name.
 
 Returns **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** Final configuration of the instance.
 
@@ -236,9 +237,19 @@ Mixin for other multiple injections.
 
 -   `SuperClass`  
 
+#### inject
+
+**Properties**
+
+-   `inject` **[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)** A default list of injections.
+
+#### destroy
+
+Clear injected methods.
+
 ### Observable
 
-**Extends mix().with(FactoryMixin, ObservableMixin)**
+**Extends Object**
 
 ### Configurable
 
@@ -437,7 +448,7 @@ Returns **[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refe
 
 ## Symbolic
 
-Create a getter/setter for symbolic objects's properties.
+Create a symbolic key for objects's properties.
 
 **Parameters**
 
@@ -535,21 +546,6 @@ Returns **[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refe
 
 ## Url
 
-### UrlProperties
-
-Type: [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)
-
-**Properties**
-
--   `protocol` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The url's protocol (if defined).
--   `username` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The username used (if defined).
--   `password` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The password used (if defined).
--   `host` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The url's host.
--   `hostname` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The url's hostname.
--   `port` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The url's port (if defined).
--   `search` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The url's query params.
--   `hash` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The url's hash.
-
 ### parse
 
 Parse and split an url in its components.
@@ -558,7 +554,7 @@ Parse and split an url in its components.
 
 -   `url` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The url to parse. (optional, default `''`)
 
-Returns **UrlProperties** The url properties
+Returns **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** The url properties.
 
 ### serialize
 
@@ -568,7 +564,7 @@ Serialize an object in FormData format.
 
 -   `obj` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** The object to convert.
 -   `prefix` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The prefix to use in case of recursion.
--   `chunkFn` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** ? The callback function to use for chunking a key/value pair. (optional, default `chunk`)
+-   `chunkFn` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)?** The callback function to use for chunking a key/value pair. (optional, default `chunk`)
 
 Returns **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** An object to serialize.
 
@@ -711,12 +707,20 @@ Url helper class.
 **Parameters**
 
 -   `path` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The url to handle.
--   `baseUrl` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** ? The optional base url.
+-   `baseUrl` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)?** The optional base url.
 
 **Properties**
 
--   `href` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The full url string.
 -   `searchParams` **SearchParams** The url query string interface.
+-   `href` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The full url string.
+-   `protocol` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The url's protocol (if defined).
+-   `username` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The username used (if defined).
+-   `password` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The password used (if defined).
+-   `host` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The url's host.
+-   `hostname` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The url's hostname.
+-   `port` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The url's port (if defined).
+-   `search` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The url's query params.
+-   `hash` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The url's hash.
 
 #### join
 
