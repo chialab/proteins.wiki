@@ -7,22 +7,27 @@
 -   [off](#off)
 -   [trigger](#trigger)
 -   [Factory](#factory)
+    -   [CONTEXT_SYM](#context_sym)
     -   [CONFIG_SYM](#config_sym)
     -   [LISTENERS_SYM](#listeners_sym)
+    -   [FactoryMixin](#factorymixin)
+        -   [SYM](#sym)
+        -   [init](#init)
+        -   [destroy](#destroy)
     -   [ObservableMixin](#observablemixin)
         -   [on](#on-1)
         -   [off](#off-1)
         -   [trigger](#trigger-1)
         -   [listen](#listen)
         -   [unlisten](#unlisten)
-        -   [destroy](#destroy)
+        -   [destroy](#destroy-1)
     -   [ConfigurableMixin](#configurablemixin)
         -   [defaultConfig](#defaultconfig)
         -   [config](#config)
-        -   [destroy](#destroy-1)
+        -   [destroy](#destroy-2)
     -   [InjectableMixin](#injectablemixin)
         -   [inject](#inject)
-        -   [destroy](#destroy-2)
+        -   [destroy](#destroy-3)
     -   [Observable](#observable)
     -   [Configurable](#configurable)
     -   [Factory](#factory-1)
@@ -40,6 +45,12 @@
     -   [MixinScope](#mixinscope)
         -   [with](#with)
         -   [has](#has-1)
+-   [walk](#walk)
+-   [entries](#entries)
+-   [methods](#methods)
+-   [properties](#properties)
+-   [reduce](#reduce)
+-   [has](#has-2)
 -   [Symbolic](#symbolic)
 -   [isFunction](#isfunction)
 -   [isString](#isstring)
@@ -62,9 +73,9 @@
     -   [SearchParams](#searchparams)
         -   [keys](#keys)
         -   [values](#values)
-        -   [entries](#entries)
+        -   [entries](#entries-1)
         -   [get](#get-1)
-        -   [has](#has-2)
+        -   [has](#has-3)
         -   [set](#set-1)
         -   [delete](#delete)
         -   [sort](#sort)
@@ -125,6 +136,10 @@ Returns **[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refe
 A set of classes with super powers.
 For direct or extended use.
 
+### CONTEXT_SYM
+
+Symbol for Factory context.
+
 ### CONFIG_SYM
 
 Symbol for Factory configuration.
@@ -132,6 +147,35 @@ Symbol for Factory configuration.
 ### LISTENERS_SYM
 
 Symbol for Factory listeners.
+
+### FactoryMixin
+
+Base Factory mixin.
+
+**Parameters**
+
+-   `SuperClass`  
+
+#### SYM
+
+**Properties**
+
+-   `A` **[Symbolic](#symbolic)** symbolic defintion for the Factory constructor.
+
+#### init
+
+Init a new Factory with the same context.
+
+**Parameters**
+
+-   `Factory` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** The Factory constructor.
+-   `args` **...any** A list of arguments for the constructor.
+
+Returns **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** The new instance.
+
+#### destroy
+
+Clear the context.
 
 ### ObservableMixin
 
@@ -443,6 +487,68 @@ Check if the SuperClass has been already mixed with a mixin function.
 **Parameters**
 
 -   `mixin` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** The mixin function.
+
+Returns **[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
+
+## walk
+
+Iterate all prototype chain of a class.
+
+**Parameters**
+
+-   `Ctr` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** The class to iterate.
+-   `callback` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)?** A callback function for each prototype.
+
+Returns **[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)&lt;[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)>** 
+
+## entries
+
+Retrieve a list of properties and methods (with their descriptors) for the class.
+
+**Parameters**
+
+-   `Ctr` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** The class to analyze.
+-   `filter` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)?** A filter function for the property. (optional, default `()=>true`)
+
+Returns **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** 
+
+## methods
+
+Retrieve definitions of methods for the class.
+
+**Parameters**
+
+-   `Ctr` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** The class to analyze.
+
+Returns **[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)&lt;[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)>** 
+
+## properties
+
+Retrieve definitions of properties for the class.
+
+**Parameters**
+
+-   `Ctr` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** The class to analyze.
+
+## reduce
+
+Get all definitions for a given property in the prototype chain.
+
+**Parameters**
+
+-   `Ctr` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** The class to analyze.
+-   `property` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The property name to collect.
+
+Returns **[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)&lt;[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)>** 
+
+## has
+
+Check if a method or a property is in the prototype chain.
+
+**Parameters**
+
+-   `Ctr` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** The class to analyze.
+-   `property` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The property name to verify.
 
 Returns **[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
 
