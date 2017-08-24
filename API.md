@@ -45,12 +45,13 @@
     -   [MixinScope](#mixinscope)
         -   [with](#with)
         -   [has](#has-1)
--   [walk](#walk)
--   [entries](#entries)
--   [methods](#methods)
--   [properties](#properties)
--   [reduce](#reduce)
--   [has](#has-2)
+-   [Proto](#proto)
+    -   [walk](#walk)
+    -   [entries](#entries)
+    -   [methods](#methods)
+    -   [properties](#properties)
+    -   [reduce](#reduce)
+    -   [has](#has-2)
 -   [Symbolic](#symbolic)
 -   [isFunction](#isfunction)
 -   [isString](#isstring)
@@ -490,7 +491,14 @@ Check if the SuperClass has been already mixed with a mixin function.
 
 Returns **[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
 
-## walk
+## Proto
+
+**Parameters**
+
+-   `Ctr`  
+-   `callback`  
+
+### walk
 
 Iterate all prototype chain of a class.
 
@@ -501,7 +509,7 @@ Iterate all prototype chain of a class.
 
 Returns **[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)&lt;[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)>** 
 
-## entries
+### entries
 
 Retrieve a list of properties and methods (with their descriptors) for the class.
 
@@ -512,7 +520,7 @@ Retrieve a list of properties and methods (with their descriptors) for the class
 
 Returns **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** 
 
-## methods
+### methods
 
 Retrieve definitions of methods for the class.
 
@@ -522,7 +530,7 @@ Retrieve definitions of methods for the class.
 
 Returns **[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)&lt;[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)>** 
 
-## properties
+### properties
 
 Retrieve definitions of properties for the class.
 
@@ -530,7 +538,7 @@ Retrieve definitions of properties for the class.
 
 -   `Ctr` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** The class to analyze.
 
-## reduce
+### reduce
 
 Get all definitions for a given property in the prototype chain.
 
@@ -541,7 +549,7 @@ Get all definitions for a given property in the prototype chain.
 
 Returns **[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)&lt;[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)>** 
 
-## has
+### has
 
 Check if a method or a property is in the prototype chain.
 
