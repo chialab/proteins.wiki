@@ -51,7 +51,7 @@ let update = {
     },
 };
 ```
-### Result
+**Result**
 ```js
 let newPackage = merge(package, update);
 
@@ -70,7 +70,7 @@ But you can also specify some configuration and exec the merge with a different 
 Options are:
 * **mergeObjects**: by default, Proteins execs a deep merge between sub-objects. To disable this behaviour set this property to `false` (it will completely replace the key with the last object found).
 
-### Result
+**Result**
 ```js
 let newPackage = merge.config({ mergeObjects: false })(package, update);
 
@@ -86,7 +86,7 @@ console.log(newPackage.devDependencies.mocha);    // -> "3.0.0"
 ```
 * **joinArrays**: by default, Proteins does not handle sub-arrays merging (it replaces with the last array). But if you want to concat sub arrays (without duplicates), set this property to `true`.
 
-### Result
+**Result**
 ```js
 let newPackage = merge.config({ joinArrays: true })(package, update);
 
@@ -102,7 +102,7 @@ console.log(newPackage.devDependencies.mocha);    // -> undefined
 ```
 * **strictMerge**: by default, Proteins adds all new keys to the starting object. If a you want a restricted set of keys and you have to handle untrusted sources, you should set this property to `true`. Only first-object keys will be merged.
 
-### Result
+**Result**
 
 ```js
 let newPackage = merge.config({ strictMerge: true })(package, update);
