@@ -1,3 +1,5 @@
+Sometimes, JavaScript is very odd, especially when you need to recognise the input parameter type of a function. In order to keep the code clear and more safe, Proteins exports a set of type checking function:
+
 ## Functions
 
 ```js
@@ -31,6 +33,10 @@ isString('2')     // -> true
 ```js
 import { isNumber } from '@chialab/proteins';
 
+// some js oddities
+isNaN('2') // -> false
+typeof NaN === 'number' // -> true
+
 isNumber(2)   // -> true
 isNumber('2') // -> false
 isNumber(NaN) // -> false
@@ -58,6 +64,9 @@ isDate('2017/05/12') // -> false
 
 ```js
 import { isObject } from '@chialab/proteins';
+
+// some js oddities
+typeof null === 'object' // -> true
 
 isObject({})         // -> true
 isObject(new Date()) // -> false
