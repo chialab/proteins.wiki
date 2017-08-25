@@ -162,7 +162,7 @@ Returns **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Ref
 
 **Parameters**
 
--   `args` **...any?** Arguments for the constructor.
+-   `args` **...any?** Arguments for super initialize.
 
 #### BaseFactory.SYM
 
