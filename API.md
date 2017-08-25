@@ -11,10 +11,12 @@
     -   [CONFIG_SYM](#config_sym)
     -   [LISTENERS_SYM](#listeners_sym)
     -   [FactoryMixin](#factorymixin)
-        -   [SYM](#sym)
+    -   [BaseFactory](#basefactory)
+        -   [BaseFactory.SYM](#basefactorysym)
         -   [init](#init)
         -   [destroy](#destroy)
     -   [ObservableMixin](#observablemixin)
+    -   [Observable](#observable)
         -   [on](#on-1)
         -   [off](#off-1)
         -   [trigger](#trigger-1)
@@ -22,15 +24,12 @@
         -   [unlisten](#unlisten)
         -   [destroy](#destroy-1)
     -   [ConfigurableMixin](#configurablemixin)
-        -   [defaultConfig](#defaultconfig)
+    -   [Configurable](#configurable)
         -   [config](#config)
         -   [destroy](#destroy-2)
     -   [InjectableMixin](#injectablemixin)
-        -   [inject](#inject)
-        -   [destroy](#destroy-3)
-    -   [Observable](#observable)
-    -   [Configurable](#configurable)
     -   [Factory](#factory-1)
+        -   [destroy](#destroy-3)
 -   [keypath](#keypath)
     -   [get](#get)
     -   [set](#set)
@@ -155,13 +154,19 @@ Base Factory mixin.
 
 **Parameters**
 
--   `SuperClass`  
+-   `SuperClass` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** The class to mix.
 
-#### SYM
+Returns **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** A base Factory constructor.
 
-**Properties**
+### BaseFactory
 
--   `A` **[Symbolic](#symbolic)** symbolic defintion for the Factory constructor.
+**Parameters**
+
+-   `args` **...any?** Arguments for the constructor.
+
+#### BaseFactory.SYM
+
+A symbolic defintion for the Factory constructor.
 
 #### init
 
@@ -184,7 +189,15 @@ Events emitter mixin.
 
 **Parameters**
 
--   `SuperClass`  
+-   `SuperClass` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** The class to mix.
+
+Returns **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** A Observable constructor.
+
+### Observable
+
+**Parameters**
+
+-   `args` **...any?** Arguments for the constructor.
 
 #### on
 
@@ -251,12 +264,20 @@ Configurable mixin.
 
 **Parameters**
 
--   `SuperClass`  
+-   `SuperClass` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** The class to mix.
+
+Returns **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** A Configurable constructor.
+
+### Configurable
+
+**Parameters**
+
 -   `config` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)?** The instance configuration object.
+-   `args` **...any?** Other arguments for the super constructor.
 
-#### defaultConfig
+**Properties**
 
-Default config object.
+-   `defaultConfig` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** Default config object.
 
 #### config
 
@@ -280,9 +301,15 @@ Mixin for other multiple injections.
 
 **Parameters**
 
--   `SuperClass`  
+-   `SuperClass` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** The class to mix.
 
-#### inject
+Returns **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** A Factory constructor.
+
+### Factory
+
+**Parameters**
+
+-   `args` **...any?** Arguments for the constructor.
 
 **Properties**
 
@@ -292,23 +319,7 @@ Mixin for other multiple injections.
 
 Clear injected methods.
 
-### Observable
-
-**Extends Object**
-
-### Configurable
-
-**Extends Observable**
-
-### Factory
-
-**Extends Configurable**
-
 ## keypath
-
-**Parameters**
-
--   `obj`  
 
 ### get
 
@@ -383,9 +394,8 @@ Push or replace a value in array.
 
 -   `obj` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** The object scope
 -   `path` **([String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String) \| [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array))** The path of the property to retrieve
--   `value`  
+-   `value` **any** The value to push
 -   `index` **[number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)?** The index to replace (empty, push at the end)
--   `The` **any** value to push
 
 
 -   Throws **[Error](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Error)** throw error when object scope is invalid undefined
@@ -396,12 +406,12 @@ Returns **[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refere
 ### empty
 
 Reset the value at the given path.
-Object => remove all keys from the object
-Array => remove all values from the array
-String => reset to empty string
-Number => reset to 0
 
--   => reset to null
+-   Object → remove all keys from the object
+-   Array → remove all values from the array
+-   String → reset to empty string
+-   Number → reset to 0
+-   any → reset to null
 
 **Parameters**
 
@@ -493,11 +503,6 @@ Returns **[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refe
 
 ## Proto
 
-**Parameters**
-
--   `Ctr`  
--   `callback`  
-
 ### walk
 
 Iterate all prototype chain of a class.
@@ -566,7 +571,7 @@ Create a symbolic key for objects's properties.
 
 **Parameters**
 
--   `property`  
+-   `property` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The Symbol name
 
 ## isFunction
 
