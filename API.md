@@ -93,7 +93,7 @@ Clone an object.
 **Parameters**
 
 -   `obj` **any** The instance to clone.
--   `callback` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)?** A modifier function for each property. (optional, default `noop`)
+-   `callback` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)?** A modifier function for each property.
 
 Returns **any** The clone of the object.
 
@@ -476,10 +476,6 @@ Returns **MixinScope** A MixinScope instance.
 ### MixinScope
 
 A Mixin helper class.
-
-**Parameters**
-
--   `superclass`  
 
 #### with
 
