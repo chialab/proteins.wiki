@@ -15,8 +15,8 @@
         -   [BaseFactory.SYM](#basefactorysym)
         -   [init](#init)
         -   [destroy](#destroy)
-    -   [ObservableMixin](#observablemixin)
-    -   [Observable](#observable)
+    -   [EmitterMixin](#emittermixin)
+    -   [Emitter](#emitter)
         -   [on](#on-1)
         -   [off](#off-1)
         -   [trigger](#trigger-1)
@@ -44,6 +44,9 @@
     -   [MixinScope](#mixinscope)
         -   [with](#with)
         -   [has](#has-1)
+-   [SYM](#sym)
+-   [triggerChanges](#triggerchanges)
+-   [Observable](#observable)
 -   [Proto](#proto)
     -   [walk](#walk)
     -   [entries](#entries)
@@ -183,7 +186,7 @@ Returns **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refer
 
 Clear the context.
 
-### ObservableMixin
+### EmitterMixin
 
 Events emitter mixin.
 
@@ -191,9 +194,9 @@ Events emitter mixin.
 
 -   `SuperClass` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** The class to mix.
 
-Returns **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** A Observable constructor.
+Returns **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** A Emitter constructor.
 
-### Observable
+### Emitter
 
 **Parameters**
 
@@ -496,6 +499,35 @@ Check if the SuperClass has been already mixed with a mixin function.
 -   `mixin` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)** The mixin function.
 
 Returns **[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
+
+## SYM
+
+**Properties**
+
+-   `property` **[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The path to the changed property.
+-   `oldValue` **any** The old value for the property.
+-   `newValue` **any** The new value for the property.
+-   `added` **[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)** A list of added items to an array.
+-   `remove` **[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)** A list of remove items from an array.
+
+## triggerChanges
+
+Trigger object changes.
+
+**Parameters**
+
+-   `scope` **([Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) \| [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array))** The updated object.
+-   `changeset` **ChangeSet** The changes descriptor.
+
+## Observable
+
+Create an Observable object for a set of data or an array.
+
+**Parameters**
+
+-   `data` **([Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) \| [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array))** The object to observe.
+
+Returns **[Proxy](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Proxy)** The observed object proxy.
 
 ## Proto
 
