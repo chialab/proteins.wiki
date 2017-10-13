@@ -44,7 +44,7 @@
     -   [MixinScope](#mixinscope)
         -   [with](#with)
         -   [has](#has-1)
--   [SYM](#sym)
+-   [OBSERVABLE_SYM](#observable_sym)
 -   [triggerChanges](#triggerchanges)
 -   [Observable](#observable)
 -   [Proto](#proto)
@@ -500,7 +500,7 @@ Check if the SuperClass has been already mixed with a mixin function.
 
 Returns **[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
 
-## SYM
+## OBSERVABLE_SYM
 
 **Properties**
 
