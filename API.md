@@ -56,6 +56,7 @@
     -   [has](#has-2)
     -   [get](#get-1)
     -   [set](#set-1)
+    -   [extend](#extend)
     -   [reconstruct](#reconstruct)
 -   [Symbolic](#symbolic)
 -   [isFunction](#isfunction)
@@ -615,6 +616,17 @@ Set prototype to an object.
 -   `obj`  
 -   `proto` **([Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) \| [Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function))** The prototype or the class to use.
 -   `Ctr` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** The object to update.
+
+### extend
+
+Extend a prototype.
+
+**Parameters**
+
+-   `proto1` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** The prototype to extend.
+-   `proto2` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** The prototype to use.
+
+Returns **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** The new prototype.
 
 ### reconstruct
 
