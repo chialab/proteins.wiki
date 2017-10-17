@@ -1,5 +1,3 @@
-# Observables
-
 Create a deep-observed dataset of objects using the `Observable` class, proxing objects (or arrays) in order to emit the `change` event every time a property has been updated.
 ```js
 import { Observable } from '@chialab/proteins';
