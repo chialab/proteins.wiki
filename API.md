@@ -54,6 +54,7 @@
     -   [properties](#properties)
     -   [reduce](#reduce)
     -   [has](#has-2)
+    -   [get](#get-1)
 -   [Symbolic](#symbolic)
 -   [isFunction](#isfunction)
 -   [isString](#isstring)
@@ -77,7 +78,7 @@
         -   [keys](#keys)
         -   [values](#values)
         -   [entries](#entries-1)
-        -   [get](#get-1)
+        -   [get](#get-2)
         -   [has](#has-3)
         -   [set](#set-1)
         -   [delete](#delete)
@@ -592,6 +593,16 @@ Check if a method or a property is in the prototype chain.
 -   `property` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The property name to verify.
 
 Returns **[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
+
+### get
+
+Retrieve prototype of an object.
+
+**Parameters**
+
+-   `Ctr` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** The object to analyze.
+
+Returns **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** The prototype.
 
 ## Symbolic
 
