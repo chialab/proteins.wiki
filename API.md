@@ -55,6 +55,8 @@
     -   [reduce](#reduce)
     -   [has](#has-2)
     -   [get](#get-1)
+    -   [set](#set-1)
+    -   [reconstruct](#reconstruct)
 -   [Symbolic](#symbolic)
 -   [isFunction](#isfunction)
 -   [isString](#isstring)
@@ -80,7 +82,7 @@
         -   [entries](#entries-1)
         -   [get](#get-2)
         -   [has](#has-3)
-        -   [set](#set-1)
+        -   [set](#set-2)
         -   [delete](#delete)
         -   [sort](#sort)
     -   [Url](#url-1)
@@ -603,6 +605,26 @@ Retrieve prototype of an object.
 -   `Ctr` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** The object to analyze.
 
 Returns **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** The prototype.
+
+### set
+
+Set prototype to an object.
+
+**Parameters**
+
+-   `obj`  
+-   `proto` **([Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object) \| [Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function))** The prototype or the class to use.
+-   `Ctr` **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** The object to update.
+
+### reconstruct
+
+Create a new instance of an object without constructor.
+
+**Parameters**
+
+-   `Ctr` **([Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function) \| [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object))** The class or the prototype to reconstruct.
+
+Returns **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** The new instance.
 
 ## Symbolic
 
