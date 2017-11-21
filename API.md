@@ -101,6 +101,7 @@ Clone an object.
 
 -   `obj` **any** The instance to clone.
 -   `callback` **[Function](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function)?** A modifier function for each property.
+-   `cache` **[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)?** The cache array for circular references.
 
 Returns **any** The clone of the object.
 
