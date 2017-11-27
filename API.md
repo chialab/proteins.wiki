@@ -114,7 +114,6 @@ Recursive objects equivalence check.
 
 -   `obj1` **any** The original object.
 -   `obj2` **any** The object to compare
--   `processing` **[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)?** A list of already processed comparisons. (optional, default `[]`)
 
 Returns **[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
 
