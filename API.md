@@ -3,6 +3,7 @@
 ### Table of Contents
 
 -   [clone](#clone)
+-   [equivalent](#equivalent)
 -   [on](#on)
 -   [off](#off)
 -   [trigger](#trigger)
@@ -104,6 +105,18 @@ Clone an object.
 -   `cache` **[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)?** The cache array for circular references.
 
 Returns **any** The clone of the object.
+
+## equivalent
+
+Recursive objects equivalence check.
+
+**Parameters**
+
+-   `obj1` **any** The original object.
+-   `obj2` **any** The object to compare
+-   `processing` **[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)?** A list of already processed comparisons. (optional, default `[]`)
+
+Returns **[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
 
 ## on
 
