@@ -60,8 +60,8 @@
     -   [extend](#extend)
     -   [reconstruct](#reconstruct)
 -   [registry](#registry)
+-   [SymbolPolyfill](#symbolpolyfill)
 -   [Symbolic](#symbolic)
--   [SymbolicFactory](#symbolicfactory)
     -   [isSymbolic](#issymbolic)
 -   [isFunction](#isfunction)
 -   [isString](#isstring)
@@ -658,7 +658,7 @@ Returns **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Refer
 
 Polyfill registry for symbols.
 
-## Symbolic
+## SymbolPolyfill
 
 Polyfill for Symbol.
 
@@ -666,7 +666,7 @@ Polyfill for Symbol.
 
 -   `property` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The Symbol name.
 
-## SymbolicFactory
+## Symbolic
 
 Create a symbolic key for objects's properties.
 
