@@ -59,7 +59,10 @@
     -   [set](#set-1)
     -   [extend](#extend)
     -   [reconstruct](#reconstruct)
+-   [registry](#registry)
 -   [Symbolic](#symbolic)
+-   [SymbolicFactory](#symbolicfactory)
+    -   [isSymbolic](#issymbolic)
 -   [isFunction](#isfunction)
 -   [isString](#isstring)
 -   [isNumber](#isnumber)
@@ -651,13 +654,37 @@ Create a new instance of an object without constructor.
 
 Returns **[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)** The new instance.
 
+## registry
+
+Polyfill registry for symbols.
+
 ## Symbolic
+
+Polyfill for Symbol.
+
+**Parameters**
+
+-   `property` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The Symbol name.
+
+## SymbolicFactory
 
 Create a symbolic key for objects's properties.
 
 **Parameters**
 
--   `property` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The Symbol name
+-   `property` **[string](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)** The Symbol name.
+
+Returns **([Symbol](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol) \| [Symbolic](#symbolic))** 
+
+### isSymbolic
+
+Check if an instance is a Symbol.
+
+**Parameters**
+
+-   `sym` **([Symbol](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Symbol) \| [Symbolic](#symbolic))** The symbol to check.
+
+Returns **[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
 
 ## isFunction
 
