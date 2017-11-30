@@ -3,7 +3,7 @@
 ```js
 import { Symbolic } from '@chialab/proteins';
 
-const OWNER_SYMBOL = new Symbolic('owner');
+const OWNER_SYMBOL = Symbolic('owner');
 const scope = {};
 
 scope[OWNER_SYMBOL] = 11;
@@ -17,7 +17,7 @@ console.log(Object.keys(scope)); // []
 ```js
 import { Symbolic } from '@chialab/proteins';
 
-const OWNER_SYMBOL = new Symbolic('owner');
+const OWNER_SYMBOL = Symbolic('owner');
 const scope = {};
 
 console.log(OWNER_SYMBOL.has(scope)); // false
