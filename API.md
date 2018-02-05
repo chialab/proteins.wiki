@@ -48,6 +48,8 @@
 -   [OBSERVABLE_SYM](#observable_sym)
 -   [triggerChanges](#triggerchanges)
 -   [Observable](#observable)
+    -   [reobserve](#reobserve)
+-   [Example](#example)
 -   [Proto](#proto)
     -   [walk](#walk)
     -   [entries](#entries)
@@ -548,6 +550,33 @@ Create an Observable object for a set of data or an array.
 -   `data` **([Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object) \| [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array))** The object to observe.
 
 Returns **[Proxy](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Proxy)** The observed object proxy.
+
+### reobserve
+
+Re-observe an array or an object after adding a property.
+
+You should invoke this static method only after adding a new property
+to an object, and only if you wish to support browsers that do not have
+native Proxy object. This is required because it is impossible to
+intercept new properties added to an existing object from the polyfill.
+
+## Example
+
+```js
+const myObservable = new Observable({ foo: 'foo' });
+
+// This is not enough to trigger changes in older browsers!
+myObservable.bar = 'bar';
+
+// So, you should invoke this immediately after:
+Observable.reobserve(myObservable);
+```
+
+**Parameters**
+
+-   `data` **([Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object) \| [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array))** Data to be re-observed.
+
+Returns **void** 
 
 ## Proto
 
