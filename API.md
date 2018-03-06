@@ -2,102 +2,102 @@
 
 ### Table of Contents
 
--   [clone](#clone)
--   [equivalent](#equivalent)
--   [on](#on)
--   [off](#off)
--   [trigger](#trigger)
--   [Factory](#factory)
-    -   [CONTEXT_SYM](#context_sym)
-    -   [CONFIG_SYM](#config_sym)
-    -   [LISTENERS_SYM](#listeners_sym)
-    -   [FactoryMixin](#factorymixin)
-    -   [BaseFactory](#basefactory)
-        -   [BaseFactory.SYM](#basefactorysym)
-        -   [init](#init)
-        -   [destroy](#destroy)
-    -   [EmitterMixin](#emittermixin)
-    -   [Emitter](#emitter)
-        -   [on](#on-1)
-        -   [off](#off-1)
-        -   [trigger](#trigger-1)
-        -   [listen](#listen)
-        -   [unlisten](#unlisten)
-        -   [destroy](#destroy-1)
-    -   [ConfigurableMixin](#configurablemixin)
-    -   [Configurable](#configurable)
-        -   [config](#config)
-        -   [destroy](#destroy-2)
-    -   [InjectableMixin](#injectablemixin)
-    -   [Factory](#factory-1)
-        -   [destroy](#destroy-3)
--   [keypath](#keypath)
-    -   [get](#get)
-    -   [set](#set)
-    -   [has](#has)
-    -   [ensure](#ensure)
-    -   [insert](#insert)
-    -   [empty](#empty)
-    -   [del](#del)
--   [merge](#merge)
-    -   [config](#config-1)
--   [mix](#mix)
-    -   [MixinScope](#mixinscope)
-        -   [with](#with)
-        -   [has](#has-1)
--   [OBSERVABLE_SYM](#observable_sym)
--   [triggerChanges](#triggerchanges)
--   [Observable](#observable)
-    -   [reobserve](#reobserve)
--   [Example](#example)
--   [Proto](#proto)
-    -   [walk](#walk)
-    -   [entries](#entries)
-    -   [methods](#methods)
-    -   [properties](#properties)
-    -   [reduce](#reduce)
-    -   [has](#has-2)
-    -   [get](#get-1)
-    -   [set](#set-1)
-    -   [extend](#extend)
-    -   [reconstruct](#reconstruct)
--   [registry](#registry)
--   [SymbolPolyfill](#symbolpolyfill)
--   [Symbolic](#symbolic)
-    -   [isSymbolic](#issymbolic)
--   [isFunction](#isfunction)
--   [isString](#isstring)
--   [isNumber](#isnumber)
--   [isBoolean](#isboolean)
--   [isDate](#isdate)
--   [isObject](#isobject)
--   [isUndefined](#isundefined)
--   [isArray](#isarray)
--   [isFalsy](#isfalsy)
--   [Url](#url)
-    -   [parse](#parse)
-    -   [serialize](#serialize)
-    -   [unserialize](#unserialize)
-    -   [join](#join)
-    -   [resolve](#resolve)
-    -   [isAbsoluteUrl](#isabsoluteurl)
-    -   [isDataUrl](#isdataurl)
-    -   [isLocalUrl](#islocalurl)
-    -   [SearchParams](#searchparams)
-        -   [keys](#keys)
-        -   [values](#values)
-        -   [entries](#entries-1)
-        -   [get](#get-2)
-        -   [has](#has-3)
-        -   [set](#set-2)
-        -   [delete](#delete)
-        -   [sort](#sort)
-    -   [Url](#url-1)
-        -   [join](#join-1)
-        -   [resolve](#resolve-1)
-        -   [isAbsoluteUrl](#isabsoluteurl-1)
-        -   [isDataUrl](#isdataurl-1)
-        -   [isLocalUrl](#islocalurl-1)
+-   [clone][1]
+-   [equivalent][2]
+-   [on][3]
+-   [off][4]
+-   [trigger][5]
+-   [Factory][6]
+    -   [CONTEXT_SYM][7]
+    -   [CONFIG_SYM][8]
+    -   [LISTENERS_SYM][9]
+    -   [FactoryMixin][10]
+    -   [BaseFactory][11]
+        -   [BaseFactory.SYM][12]
+        -   [init][13]
+        -   [destroy][14]
+    -   [EmitterMixin][15]
+    -   [Emitter][16]
+        -   [on][17]
+        -   [off][18]
+        -   [trigger][19]
+        -   [listen][20]
+        -   [unlisten][21]
+        -   [destroy][22]
+    -   [ConfigurableMixin][23]
+    -   [Configurable][24]
+        -   [config][25]
+        -   [destroy][26]
+    -   [InjectableMixin][27]
+    -   [Factory][28]
+        -   [destroy][29]
+-   [keypath][30]
+    -   [get][31]
+    -   [set][32]
+    -   [has][33]
+    -   [ensure][34]
+    -   [insert][35]
+    -   [empty][36]
+    -   [del][37]
+-   [merge][38]
+    -   [config][39]
+-   [mix][40]
+    -   [MixinScope][41]
+        -   [with][42]
+        -   [has][43]
+-   [OBSERVABLE_SYM][44]
+-   [triggerChanges][45]
+-   [Observable][46]
+    -   [reobserve][47]
+-   [Example][48]
+-   [Proto][49]
+    -   [walk][50]
+    -   [entries][51]
+    -   [methods][52]
+    -   [properties][53]
+    -   [reduce][54]
+    -   [has][55]
+    -   [get][56]
+    -   [set][57]
+    -   [extend][58]
+    -   [reconstruct][59]
+-   [registry][60]
+-   [SymbolPolyfill][61]
+-   [Symbolic][62]
+    -   [isSymbolic][63]
+-   [isFunction][64]
+-   [isString][65]
+-   [isNumber][66]
+-   [isBoolean][67]
+-   [isDate][68]
+-   [isObject][69]
+-   [isUndefined][70]
+-   [isArray][71]
+-   [isFalsy][72]
+-   [Url][73]
+    -   [parse][74]
+    -   [serialize][75]
+    -   [unserialize][76]
+    -   [join][77]
+    -   [resolve][78]
+    -   [isAbsoluteUrl][79]
+    -   [isDataUrl][80]
+    -   [isLocalUrl][81]
+    -   [SearchParams][82]
+        -   [keys][83]
+        -   [values][84]
+        -   [entries][85]
+        -   [get][86]
+        -   [has][87]
+        -   [set][88]
+        -   [delete][89]
+        -   [sort][90]
+    -   [Url][91]
+        -   [join][92]
+        -   [resolve][93]
+        -   [isAbsoluteUrl][94]
+        -   [isDataUrl][95]
+        -   [isLocalUrl][96]
 
 ## clone
 
@@ -106,8 +106,8 @@ Clone an object.
 **Parameters**
 
 -   `obj` **any** The instance to clone.
--   `callback` **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)?** A modifier function for each property.
--   `cache` **[Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array)?** The cache array for circular references.
+-   `callback` **[Function][97]?** A modifier function for each property.
+-   `cache` **[Array][98]?** The cache array for circular references.
 
 Returns **any** The clone of the object.
 
@@ -120,7 +120,7 @@ Recursive objects equivalence check.
 -   `obj1` **any** The original object.
 -   `obj2` **any** The object to compare
 
-Returns **[Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
+Returns **[Boolean][99]** 
 
 ## on
 
@@ -128,11 +128,11 @@ Add a callback for the specified trigger.
 
 **Parameters**
 
--   `scope` **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** The event scope
--   `name` **[String](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The event name
--   `callback` **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** The callback function
+-   `scope` **[Object][100]** The event scope
+-   `name` **[String][101]** The event name
+-   `callback` **[Function][97]** The callback function
 
-Returns **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** Destroy created listener with this function
+Returns **[Function][97]** Destroy created listener with this function
 
 ## off
 
@@ -140,9 +140,9 @@ Remove one or multiple listeners.
 
 **Parameters**
 
--   `scope` **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** The event scope
--   `name` **[String](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)?** Optional event name to reset
--   `callback` **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)?** Callback to remove (empty, removes all listeners).
+-   `scope` **[Object][100]** The event scope
+-   `name` **[String][101]?** Optional event name to reset
+-   `callback` **[Function][97]?** Callback to remove (empty, removes all listeners).
 
 ## trigger
 
@@ -150,11 +150,11 @@ Trigger a callback.
 
 **Parameters**
 
--   `scope` **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** The event scope
--   `name` **[String](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** Event name
+-   `scope` **[Object][100]** The event scope
+-   `name` **[String][101]** Event name
 -   `args` **...any?** Arguments to pass to callbacks
 
-Returns **[Promise](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Promise)** The final Promise of the callbacks chain
+Returns **[Promise][102]** The final Promise of the callbacks chain
 
 ## Factory
 
@@ -179,9 +179,9 @@ Base Factory mixin.
 
 **Parameters**
 
--   `SuperClass` **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** The class to mix.
+-   `SuperClass` **[Function][97]** The class to mix.
 
-Returns **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** A base Factory constructor.
+Returns **[Function][97]** A base Factory constructor.
 
 ### BaseFactory
 
@@ -199,10 +199,10 @@ Init a new Factory with the same context.
 
 **Parameters**
 
--   `Factory` **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** The Factory constructor.
+-   `Factory` **[Function][97]** The Factory constructor.
 -   `args` **...any** A list of arguments for the constructor.
 
-Returns **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** The new instance.
+Returns **[Object][100]** The new instance.
 
 #### destroy
 
@@ -214,9 +214,9 @@ Events emitter mixin.
 
 **Parameters**
 
--   `SuperClass` **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** The class to mix.
+-   `SuperClass` **[Function][97]** The class to mix.
 
-Returns **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** A Emitter constructor.
+Returns **[Function][97]** A Emitter constructor.
 
 ### Emitter
 
@@ -230,10 +230,10 @@ Add an event listener.
 
 **Parameters**
 
--   `name` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The event name.
--   `callback` **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** The callback to exec for the event.
+-   `name` **[string][101]** The event name.
+-   `callback` **[Function][97]** The callback to exec for the event.
 
-Returns **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** A listener destroyer.
+Returns **[Function][97]** A listener destroyer.
 
 #### off
 
@@ -241,8 +241,8 @@ Remove an event(s) listener(s).
 
 **Parameters**
 
--   `name` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)?** The event name.
--   `callback` **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)?** The optional callback to remove.
+-   `name` **[string][101]?** The event name.
+-   `callback` **[Function][97]?** The optional callback to remove.
 
 #### trigger
 
@@ -250,10 +250,10 @@ Dispatch an event.
 
 **Parameters**
 
--   `name` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The event name.
+-   `name` **[string][101]** The event name.
 -   `args` **...any** A list of arguments to pass to listeners.
 
-Returns **[Promise](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Promise)** It resolves when all listeners have been triggered.
+Returns **[Promise][102]** It resolves when all listeners have been triggered.
 
 #### listen
 
@@ -261,11 +261,11 @@ Listen events from another object.
 
 **Parameters**
 
--   `obj` **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** The object to listen.
--   `name` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The event name.
--   `callback` **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** The callback to exec for the event.
+-   `obj` **[Object][100]** The object to listen.
+-   `name` **[string][101]** The event name.
+-   `callback` **[Function][97]** The callback to exec for the event.
 
-Returns **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** A listener destroyer.
+Returns **[Function][97]** A listener destroyer.
 
 #### unlisten
 
@@ -273,11 +273,11 @@ Unlisten event(s) from another object(s).
 
 **Parameters**
 
--   `obj` **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)?** The object to unlisten.
--   `name` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)?** The event name.
--   `callback` **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)?** The callback to exec for the event.
+-   `obj` **[Object][100]?** The object to unlisten.
+-   `name` **[string][101]?** The event name.
+-   `callback` **[Function][97]?** The callback to exec for the event.
 
-Returns **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** A listener destroyer.
+Returns **[Function][97]** A listener destroyer.
 
 #### destroy
 
@@ -289,20 +289,20 @@ Configurable mixin.
 
 **Parameters**
 
--   `SuperClass` **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** The class to mix.
+-   `SuperClass` **[Function][97]** The class to mix.
 
-Returns **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** A Configurable constructor.
+Returns **[Function][97]** A Configurable constructor.
 
 ### Configurable
 
 **Parameters**
 
--   `config` **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)?** The instance configuration object.
+-   `config` **[Object][100]?** The instance configuration object.
 -   `args` **...any?** Other arguments for the super constructor.
 
 **Properties**
 
--   `defaultConfig` **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** Default config object.
+-   `defaultConfig` **[Object][100]** Default config object.
 
 #### config
 
@@ -310,11 +310,11 @@ Update instance configuration.
 
 **Parameters**
 
--   `config` **([Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object) \| [string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String))** The configuration to update (or the path of the configuration property).
+-   `config` **([Object][100] \| [string][101])** The configuration to update (or the path of the configuration property).
 -   `args` **...any** 
 -   `value` **any?** The value to update for the given config name.
 
-Returns **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** Final configuration of the instance.
+Returns **[Object][100]** Final configuration of the instance.
 
 #### destroy
 
@@ -326,9 +326,9 @@ Mixin for other multiple injections.
 
 **Parameters**
 
--   `SuperClass` **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** The class to mix.
+-   `SuperClass` **[Function][97]** The class to mix.
 
-Returns **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** A Factory constructor.
+Returns **[Function][97]** A Factory constructor.
 
 ### Factory
 
@@ -338,7 +338,7 @@ Returns **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference
 
 **Properties**
 
--   `inject` **[Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array)** A default list of injections.
+-   `inject` **[Array][98]** A default list of injections.
 
 #### destroy
 
@@ -352,12 +352,12 @@ Get a deep property of an object using paths
 
 **Parameters**
 
--   `obj` **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** The object scope
--   `path` **([String](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String) \| [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array))** The path of the property to retrieve
+-   `obj` **[Object][100]** The object scope
+-   `path` **([String][101] \| [Array][98])** The path of the property to retrieve
 
 
--   Throws **[Error](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Error)** throw error when object scope is undefined
--   Throws **[Error](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Error)** throw error when paths is invalid or undefined
+-   Throws **[Error][103]** throw error when object scope is undefined
+-   Throws **[Error][103]** throw error when paths is invalid or undefined
 
 Returns **any** The property value
 
@@ -367,14 +367,14 @@ Set a deep property of an object using paths
 
 **Parameters**
 
--   `obj` **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** The object scope
--   `path` **([String](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String) \| [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array))** The path of the property to set
+-   `obj` **[Object][100]** The object scope
+-   `path` **([String][101] \| [Array][98])** The path of the property to set
 -   `value` **any** The value to set
--   `ensure` **[boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** Create path if does not exists (optional, default `true`)
+-   `ensure` **[boolean][99]** Create path if does not exists (optional, default `true`)
 
 
--   Throws **[Error](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Error)** throw error when object scope is invalid undefined
--   Throws **[Error](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Error)** throw error when paths is invalid or undefined
+-   Throws **[Error][103]** throw error when object scope is invalid undefined
+-   Throws **[Error][103]** throw error when paths is invalid or undefined
 
 Returns **any** The property value
 
@@ -384,14 +384,14 @@ Check deep object property existence using paths
 
 **Parameters**
 
--   `obj` **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** The object scope
--   `path` **([String](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String) \| [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array))** The path of the property to retrieve
+-   `obj` **[Object][100]** The object scope
+-   `path` **([String][101] \| [Array][98])** The path of the property to retrieve
 
 
--   Throws **[Error](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Error)** throw error when object scope is invalid undefined
--   Throws **[Error](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Error)** throw error when paths is invalid or undefined
+-   Throws **[Error][103]** throw error when object scope is invalid undefined
+-   Throws **[Error][103]** throw error when paths is invalid or undefined
 
-Returns **[boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** The property exists or not
+Returns **[boolean][99]** The property exists or not
 
 ### ensure
 
@@ -400,14 +400,14 @@ If the value already exists, do nothing.
 
 **Parameters**
 
--   `obj` **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** The object scope
--   `path` **([String](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String) \| [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array))** The path of the property to retrieve
+-   `obj` **[Object][100]** The object scope
+-   `path` **([String][101] \| [Array][98])** The path of the property to retrieve
 -   `value`  
 -   `The` **any** default value to set
 
 
--   Throws **[Error](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Error)** throw error when object scope is invalid undefined
--   Throws **[Error](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Error)** throw error when paths is invalid or undefined
+-   Throws **[Error][103]** throw error when object scope is invalid undefined
+-   Throws **[Error][103]** throw error when paths is invalid or undefined
 
 Returns **any** The actual value for the given property
 
@@ -417,16 +417,16 @@ Push or replace a value in array.
 
 **Parameters**
 
--   `obj` **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** The object scope
--   `path` **([String](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String) \| [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array))** The path of the property to retrieve
+-   `obj` **[Object][100]** The object scope
+-   `path` **([String][101] \| [Array][98])** The path of the property to retrieve
 -   `value` **any** The value to push
--   `index` **[number](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number)?** The index to replace (empty, push at the end)
+-   `index` **[number][104]?** The index to replace (empty, push at the end)
 
 
--   Throws **[Error](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Error)** throw error when object scope is invalid undefined
--   Throws **[Error](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Error)** throw error when paths is invalid or undefined
+-   Throws **[Error][103]** throw error when object scope is invalid undefined
+-   Throws **[Error][103]** throw error when paths is invalid or undefined
 
-Returns **[Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array)** The modified array
+Returns **[Array][98]** The modified array
 
 ### empty
 
@@ -440,12 +440,12 @@ Reset the value at the given path.
 
 **Parameters**
 
--   `obj` **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** The object scope
--   `path` **([String](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String) \| [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array))** The path of the property to retrieve
+-   `obj` **[Object][100]** The object scope
+-   `path` **([String][101] \| [Array][98])** The path of the property to retrieve
 
 
--   Throws **[Error](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Error)** throw error when object scope is invalid undefined
--   Throws **[Error](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Error)** throw error when paths is invalid or undefined
+-   Throws **[Error][103]** throw error when object scope is invalid undefined
+-   Throws **[Error][103]** throw error when paths is invalid or undefined
 
 Returns **any** The modified object
 
@@ -455,12 +455,12 @@ Remove a key from the parent path.
 
 **Parameters**
 
--   `obj` **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** The object scope
--   `path` **([String](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String) \| [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array))** The path of the property to retrieve
+-   `obj` **[Object][100]** The object scope
+-   `path` **([String][101] \| [Array][98])** The path of the property to retrieve
 
 
--   Throws **[Error](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Error)** throw error when object scope is invalid undefined
--   Throws **[Error](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Error)** throw error when paths is invalid or undefined
+-   Throws **[Error][103]** throw error when object scope is invalid undefined
+-   Throws **[Error][103]** throw error when paths is invalid or undefined
 
 Returns **any** The parent path object
 
@@ -470,9 +470,9 @@ Merge two objects into a new one.
 
 **Parameters**
 
--   `objects` **...([Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object) \| [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array))** The objects to merge.
+-   `objects` **...([Object][100] \| [Array][98])** The objects to merge.
 
-Returns **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** The merged object.
+Returns **[Object][100]** The merged object.
 
 ### config
 
@@ -480,21 +480,21 @@ Create a new Merge function with passed options.
 
 **Parameters**
 
--   `options` **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** Merge options.
-    -   `options.mergeObjects` **[Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** Should merge objects keys.
-    -   `options.joinArrays` **[Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** Should join arrays instead of update keys.
-    -   `options.strictMerge` **[Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** Should merge only keys which already are in the first object.
+-   `options` **[Object][100]** Merge options.
+    -   `options.mergeObjects` **[Boolean][99]** Should merge objects keys.
+    -   `options.joinArrays` **[Boolean][99]** Should join arrays instead of update keys.
+    -   `options.strictMerge` **[Boolean][99]** Should merge only keys which already are in the first object.
 
-Returns **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** The new merge function.
+Returns **[Function][97]** The new merge function.
 
 ## mix
 
 Mix a class with a mixin.
-Inspired by Justin Fagnani (<https://github.com/justinfagnani>).
+Inspired by Justin Fagnani ([https://github.com/justinfagnani][105]).
 
 **Parameters**
 
--   `SuperClass` **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** The class to extend.
+-   `SuperClass` **[Function][97]** The class to extend.
 
 Returns **MixinScope** A MixinScope instance.
 
@@ -508,9 +508,9 @@ Mix the super class with a list of mixins.
 
 **Parameters**
 
--   `mixins` **...[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** _N_ mixin functions.
+-   `mixins` **...[Function][97]** _N_ mixin functions.
 
-Returns **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** The extended class.
+Returns **[Function][97]** The extended class.
 
 #### has
 
@@ -518,19 +518,19 @@ Check if the SuperClass has been already mixed with a mixin function.
 
 **Parameters**
 
--   `mixin` **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** The mixin function.
+-   `mixin` **[Function][97]** The mixin function.
 
-Returns **[Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
+Returns **[Boolean][99]** 
 
 ## OBSERVABLE_SYM
 
 **Properties**
 
--   `property` **[String](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The path to the changed property.
+-   `property` **[String][101]** The path to the changed property.
 -   `oldValue` **any** The old value for the property.
 -   `newValue` **any** The new value for the property.
--   `added` **[Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array)** A list of added items to an array.
--   `remove` **[Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array)** A list of remove items from an array.
+-   `added` **[Array][98]** A list of added items to an array.
+-   `remove` **[Array][98]** A list of remove items from an array.
 
 ## triggerChanges
 
@@ -538,7 +538,7 @@ Trigger object changes.
 
 **Parameters**
 
--   `scope` **([Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object) \| [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array))** The updated object.
+-   `scope` **([Object][100] \| [Array][98])** The updated object.
 -   `changeset` **ChangeSet** The changes descriptor.
 
 ## Observable
@@ -547,9 +547,9 @@ Create an Observable object for a set of data or an array.
 
 **Parameters**
 
--   `data` **([Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object) \| [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array))** The object to observe.
+-   `data` **([Object][100] \| [Array][98])** The object to observe.
 
-Returns **[Proxy](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Proxy)** The observed object proxy.
+Returns **[Proxy][106]** The observed object proxy.
 
 ### reobserve
 
@@ -574,7 +574,7 @@ Observable.reobserve(myObservable);
 
 **Parameters**
 
--   `data` **([Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object) \| [Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array))** Data to be re-observed.
+-   `data` **([Object][100] \| [Array][98])** Data to be re-observed.
 
 Returns **void** 
 
@@ -586,10 +586,10 @@ Iterate all prototype chain of a class.
 
 **Parameters**
 
--   `Ctr` **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** The class to iterate.
--   `callback` **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)?** A callback function for each prototype.
+-   `Ctr` **[Function][97]** The class to iterate.
+-   `callback` **[Function][97]?** A callback function for each prototype.
 
-Returns **[Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array)&lt;[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)>** 
+Returns **[Array][98]&lt;[string][101]>** 
 
 ### entries
 
@@ -597,10 +597,10 @@ Retrieve a list of properties and methods (with their descriptors) for the class
 
 **Parameters**
 
--   `Ctr` **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** The class to analyze.
--   `filter` **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)?** A filter function for the property. (optional, default `()=>true`)
+-   `Ctr` **[Function][97]** The class to analyze.
+-   `filter` **[Function][97]?** A filter function for the property. (optional, default `()=>true`)
 
-Returns **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** 
+Returns **[Object][100]** 
 
 ### methods
 
@@ -608,9 +608,9 @@ Retrieve definitions of methods for the class.
 
 **Parameters**
 
--   `Ctr` **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** The class to analyze.
+-   `Ctr` **[Function][97]** The class to analyze.
 
-Returns **[Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array)&lt;[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)>** 
+Returns **[Array][98]&lt;[string][101]>** 
 
 ### properties
 
@@ -618,7 +618,7 @@ Retrieve definitions of properties for the class.
 
 **Parameters**
 
--   `Ctr` **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** The class to analyze.
+-   `Ctr` **[Function][97]** The class to analyze.
 
 ### reduce
 
@@ -626,10 +626,10 @@ Get all definitions for a given property in the prototype chain.
 
 **Parameters**
 
--   `Ctr` **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** The class to analyze.
--   `property` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The property name to collect.
+-   `Ctr` **[Function][97]** The class to analyze.
+-   `property` **[string][101]** The property name to collect.
 
-Returns **[Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array)&lt;[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)>** 
+Returns **[Array][98]&lt;[Object][100]>** 
 
 ### has
 
@@ -637,10 +637,10 @@ Check if a method or a property is in the prototype chain.
 
 **Parameters**
 
--   `Ctr` **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)** The class to analyze.
--   `property` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The property name to verify.
+-   `Ctr` **[Function][97]** The class to analyze.
+-   `property` **[string][101]** The property name to verify.
 
-Returns **[Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
+Returns **[Boolean][99]** 
 
 ### get
 
@@ -648,9 +648,9 @@ Retrieve prototype of an object.
 
 **Parameters**
 
--   `Ctr` **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** The object to analyze.
+-   `Ctr` **[Object][100]** The object to analyze.
 
-Returns **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** The prototype.
+Returns **[Object][100]** The prototype.
 
 ### set
 
@@ -659,8 +659,8 @@ Set prototype to an object.
 **Parameters**
 
 -   `obj`  
--   `proto` **([Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object) \| [Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function))** The prototype or the class to use.
--   `Ctr` **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** The object to update.
+-   `proto` **([Object][100] \| [Function][97])** The prototype or the class to use.
+-   `Ctr` **[Object][100]** The object to update.
 
 ### extend
 
@@ -668,10 +668,10 @@ Extend a prototype.
 
 **Parameters**
 
--   `proto1` **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** The prototype to extend.
--   `proto2` **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** The prototype to use.
+-   `proto1` **[Object][100]** The prototype to extend.
+-   `proto2` **[Object][100]** The prototype to use.
 
-Returns **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** The new prototype.
+Returns **[Object][100]** The new prototype.
 
 ### reconstruct
 
@@ -679,9 +679,9 @@ Create a new instance of an object without constructor.
 
 **Parameters**
 
--   `Ctr` **([Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function) \| [Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object))** The class or the prototype to reconstruct.
+-   `Ctr` **([Function][97] \| [Object][100])** The class or the prototype to reconstruct.
 
-Returns **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** The new instance.
+Returns **[Object][100]** The new instance.
 
 ## registry
 
@@ -693,7 +693,7 @@ Polyfill for Symbol.
 
 **Parameters**
 
--   `property` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The Symbol name.
+-   `property` **[string][101]** The Symbol name.
 
 ## Symbolic
 
@@ -701,9 +701,9 @@ Create a symbolic key for objects's properties.
 
 **Parameters**
 
--   `property` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The Symbol name.
+-   `property` **[string][101]** The Symbol name.
 
-Returns **([Symbol](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Symbol) \| [Symbolic](#symbolic))** 
+Returns **([Symbol][107] \| [Symbolic][108])** 
 
 ### isSymbolic
 
@@ -711,9 +711,9 @@ Check if an instance is a Symbol.
 
 **Parameters**
 
--   `sym` **([Symbol](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Symbol) \| [Symbolic](#symbolic))** The symbol to check.
+-   `sym` **([Symbol][107] \| [Symbolic][108])** The symbol to check.
 
-Returns **[Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
+Returns **[Boolean][99]** 
 
 ## isFunction
 
@@ -723,7 +723,7 @@ Check if a value is a function.
 
 -   `obj` **any** The value to check.
 
-Returns **[Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
+Returns **[Boolean][99]** 
 
 ## isString
 
@@ -733,7 +733,7 @@ Check if a value is a string.
 
 -   `obj` **any** The value to check.
 
-Returns **[Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
+Returns **[Boolean][99]** 
 
 ## isNumber
 
@@ -743,7 +743,7 @@ Check if a value is a number.
 
 -   `obj` **any** The value to check.
 
-Returns **[Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
+Returns **[Boolean][99]** 
 
 ## isBoolean
 
@@ -753,7 +753,7 @@ Check if a value is a bool.
 
 -   `obj` **any** The value to check.
 
-Returns **[Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
+Returns **[Boolean][99]** 
 
 ## isDate
 
@@ -763,7 +763,7 @@ Check if a value is a date.
 
 -   `obj` **any** The value to check.
 
-Returns **[Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
+Returns **[Boolean][99]** 
 
 ## isObject
 
@@ -773,7 +773,7 @@ Check if a value is an object.
 
 -   `obj` **any** The value to check.
 
-Returns **[Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
+Returns **[Boolean][99]** 
 
 ## isUndefined
 
@@ -783,7 +783,7 @@ Check if a value is undefined.
 
 -   `obj` **any** The value to check.
 
-Returns **[Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
+Returns **[Boolean][99]** 
 
 ## isArray
 
@@ -793,7 +793,7 @@ Check if a value is an array.
 
 -   `obj` **any** The value to check.
 
-Returns **[Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
+Returns **[Boolean][99]** 
 
 ## isFalsy
 
@@ -803,7 +803,7 @@ Check if falsy value.
 
 -   `obj` **any** The value to check.
 
-Returns **[Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
+Returns **[Boolean][99]** 
 
 ## Url
 
@@ -813,9 +813,9 @@ Parse and split an url in its components.
 
 **Parameters**
 
--   `url` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The url to parse. (optional, default `''`)
+-   `url` **[string][101]** The url to parse. (optional, default `''`)
 
-Returns **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** The url properties.
+Returns **[Object][100]** The url properties.
 
 ### serialize
 
@@ -823,11 +823,11 @@ Serialize an object in FormData format.
 
 **Parameters**
 
--   `obj` **[Object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** The object to convert.
--   `prefix` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The prefix to use in case of recursion.
--   `chunkFn` **[Function](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function)?** The callback function to use for chunking a key/value pair. (optional, default `chunk`)
+-   `obj` **[Object][100]** The object to convert.
+-   `prefix` **[string][101]** The prefix to use in case of recursion.
+-   `chunkFn` **[Function][97]?** The callback function to use for chunking a key/value pair. (optional, default `chunk`)
 
-Returns **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** An object to serialize.
+Returns **[string][101]** An object to serialize.
 
 ### unserialize
 
@@ -835,9 +835,9 @@ Unserialize a string in FormData format to an object.
 
 **Parameters**
 
--   `str` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** A search string to unserialize.
+-   `str` **[string][101]** A search string to unserialize.
 
-Returns **[object](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object)** The unserialized object.
+Returns **[object][100]** The unserialized object.
 
 ### join
 
@@ -845,9 +845,9 @@ Join url paths.
 
 **Parameters**
 
--   `paths` **...[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** A list of paths to join.
+-   `paths` **...[string][101]** A list of paths to join.
 
-Returns **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The final joint string.
+Returns **[string][101]** The final joint string.
 
 ### resolve
 
@@ -855,10 +855,10 @@ Resolve relative url path.
 
 **Parameters**
 
--   `base` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The base path.
--   `relative` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The relative path.
+-   `base` **[string][101]** The base path.
+-   `relative` **[string][101]** The relative path.
 
-Returns **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The rsolved path.
+Returns **[string][101]** The rsolved path.
 
 ### isAbsoluteUrl
 
@@ -866,9 +866,9 @@ Check if an url is absolute.
 
 **Parameters**
 
--   `url` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The url to check.
+-   `url` **[string][101]** The url to check.
 
-Returns **[boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
+Returns **[boolean][99]** 
 
 ### isDataUrl
 
@@ -876,9 +876,9 @@ Check if an url is a data url.
 
 **Parameters**
 
--   `url` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The url to check.
+-   `url` **[string][101]** The url to check.
 
-Returns **[boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
+Returns **[boolean][99]** 
 
 ### isLocalUrl
 
@@ -886,9 +886,9 @@ Check if an url points to a local file.
 
 **Parameters**
 
--   `url` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The url to check.
+-   `url` **[string][101]** The url to check.
 
-Returns **[boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
+Returns **[boolean][99]** 
 
 ### SearchParams
 
@@ -896,29 +896,29 @@ Search params interface for Url.
 
 **Parameters**
 
--   `ref` **[Url](#url)** The referenced Url instance.
+-   `ref` **[Url][109]** The referenced Url instance.
 
 **Properties**
 
--   `url` **[Url](#url)** The referenced Url.
+-   `url` **[Url][109]** The referenced Url.
 
 #### keys
 
 List all entry keys.
 
-Returns **[Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array)** Entry keys list.
+Returns **[Array][98]** Entry keys list.
 
 #### values
 
 List all entry values.
 
-Returns **[Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array)** Entry values list.
+Returns **[Array][98]** Entry values list.
 
 #### entries
 
 List all entries.
 
-Returns **[Array](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array)** Entries list in format \[[key, value], [...]].
+Returns **[Array][98]** Entries list in format \[[key, value], [...]].
 
 #### get
 
@@ -926,7 +926,7 @@ Retrieve an entry.
 
 **Parameters**
 
--   `name` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The entity name to get.
+-   `name` **[string][101]** The entity name to get.
 
 Returns **any** The entity value.
 
@@ -936,9 +936,9 @@ Check if entity is defined.
 
 **Parameters**
 
--   `name` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The entity name to check.
+-   `name` **[string][101]** The entity name to check.
 
-Returns **[Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
+Returns **[Boolean][99]** 
 
 #### set
 
@@ -946,7 +946,7 @@ Set an entry value.
 
 **Parameters**
 
--   `name` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The entity name to set.
+-   `name` **[string][101]** The entity name to set.
 -   `value` **any** The entity value to set
 
 #### delete
@@ -955,7 +955,7 @@ Remove an entity from the search params.
 
 **Parameters**
 
--   `name` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The entity name to remove.
+-   `name` **[string][101]** The entity name to remove.
 
 #### sort
 
@@ -967,21 +967,21 @@ Url helper class.
 
 **Parameters**
 
--   `path` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The url to handle.
--   `baseUrl` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)?** The optional base url.
+-   `path` **[string][101]** The url to handle.
+-   `baseUrl` **[string][101]?** The optional base url.
 
 **Properties**
 
 -   `searchParams` **SearchParams** The url query string interface.
--   `href` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The full url string.
--   `protocol` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The url's protocol (if defined).
--   `username` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The username used (if defined).
--   `password` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The password used (if defined).
--   `host` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The url's host.
--   `hostname` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The url's hostname.
--   `port` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The url's port (if defined).
--   `search` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The url's query params.
--   `hash` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The url's hash.
+-   `href` **[string][101]** The full url string.
+-   `protocol` **[string][101]** The url's protocol (if defined).
+-   `username` **[string][101]** The username used (if defined).
+-   `password` **[string][101]** The password used (if defined).
+-   `host` **[string][101]** The url's host.
+-   `hostname` **[string][101]** The url's hostname.
+-   `port` **[string][101]** The url's port (if defined).
+-   `search` **[string][101]** The url's query params.
+-   `hash` **[string][101]** The url's hash.
 
 #### join
 
@@ -991,7 +991,7 @@ Join current Url with paths.
 
 -   `paths` **...any** 
 
-Returns **[Url](#url)** A new url instance.
+Returns **[Url][109]** A new url instance.
 
 #### resolve
 
@@ -999,24 +999,242 @@ Resolve a path relative to the current Url.
 
 **Parameters**
 
--   `path` **[string](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String)** The relative path.
+-   `path` **[string][101]** The relative path.
 
-Returns **[Url](#url)** A new url instance.
+Returns **[Url][109]** A new url instance.
 
 #### isAbsoluteUrl
 
 Check if current Url is absolute.
 
-Returns **[Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
+Returns **[Boolean][99]** 
 
 #### isDataUrl
 
 Check if current Url is a data url.
 
-Returns **[Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
+Returns **[Boolean][99]** 
 
 #### isLocalUrl
 
 Check if current Url points to local file.
 
-Returns **[Boolean](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean)** 
+Returns **[Boolean][99]** 
+
+[1]: #clone
+
+[2]: #equivalent
+
+[3]: #on
+
+[4]: #off
+
+[5]: #trigger
+
+[6]: #factory
+
+[7]: #context_sym
+
+[8]: #config_sym
+
+[9]: #listeners_sym
+
+[10]: #factorymixin
+
+[11]: #basefactory
+
+[12]: #basefactorysym
+
+[13]: #init
+
+[14]: #destroy
+
+[15]: #emittermixin
+
+[16]: #emitter
+
+[17]: #on-1
+
+[18]: #off-1
+
+[19]: #trigger-1
+
+[20]: #listen
+
+[21]: #unlisten
+
+[22]: #destroy-1
+
+[23]: #configurablemixin
+
+[24]: #configurable
+
+[25]: #config
+
+[26]: #destroy-2
+
+[27]: #injectablemixin
+
+[28]: #factory-1
+
+[29]: #destroy-3
+
+[30]: #keypath
+
+[31]: #get
+
+[32]: #set
+
+[33]: #has
+
+[34]: #ensure
+
+[35]: #insert
+
+[36]: #empty
+
+[37]: #del
+
+[38]: #merge
+
+[39]: #config-1
+
+[40]: #mix
+
+[41]: #mixinscope
+
+[42]: #with
+
+[43]: #has-1
+
+[44]: #observable_sym
+
+[45]: #triggerchanges
+
+[46]: #observable
+
+[47]: #reobserve
+
+[48]: #example
+
+[49]: #proto
+
+[50]: #walk
+
+[51]: #entries
+
+[52]: #methods
+
+[53]: #properties
+
+[54]: #reduce
+
+[55]: #has-2
+
+[56]: #get-1
+
+[57]: #set-1
+
+[58]: #extend
+
+[59]: #reconstruct
+
+[60]: #registry
+
+[61]: #symbolpolyfill
+
+[62]: #symbolic
+
+[63]: #issymbolic
+
+[64]: #isfunction
+
+[65]: #isstring
+
+[66]: #isnumber
+
+[67]: #isboolean
+
+[68]: #isdate
+
+[69]: #isobject
+
+[70]: #isundefined
+
+[71]: #isarray
+
+[72]: #isfalsy
+
+[73]: #url
+
+[74]: #parse
+
+[75]: #serialize
+
+[76]: #unserialize
+
+[77]: #join
+
+[78]: #resolve
+
+[79]: #isabsoluteurl
+
+[80]: #isdataurl
+
+[81]: #islocalurl
+
+[82]: #searchparams
+
+[83]: #keys
+
+[84]: #values
+
+[85]: #entries-1
+
+[86]: #get-2
+
+[87]: #has-3
+
+[88]: #set-2
+
+[89]: #delete
+
+[90]: #sort
+
+[91]: #url-1
+
+[92]: #join-1
+
+[93]: #resolve-1
+
+[94]: #isabsoluteurl-1
+
+[95]: #isdataurl-1
+
+[96]: #islocalurl-1
+
+[97]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/function
+
+[98]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Array
+
+[99]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Boolean
+
+[100]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Object
+
+[101]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/String
+
+[102]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Promise
+
+[103]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Error
+
+[104]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number
+
+[105]: https://github.com/justinfagnani
+
+[106]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Proxy
+
+[107]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Symbol
+
+[108]: #symbolic
+
+[109]: #url
