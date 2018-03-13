@@ -165,13 +165,19 @@ For direct or extended use.
 
 Symbol for Factory context.
 
+Type: [Symbolic][103]
+
 ### CONFIG_SYM
 
 Symbol for Factory configuration.
 
+Type: [Symbolic][103]
+
 ### LISTENERS_SYM
 
 Symbol for Factory listeners.
+
+Type: [Symbolic][103]
 
 ### FactoryMixin
 
@@ -192,6 +198,8 @@ Returns **[Function][97]** A base Factory constructor.
 #### BaseFactory.SYM
 
 A symbolic defintion for the Factory constructor.
+
+Type: [Symbolic][103]
 
 #### init
 
@@ -356,8 +364,8 @@ Get a deep property of an object using paths
 -   `path` **([String][101] \| [Array][98])** The path of the property to retrieve
 
 
--   Throws **[Error][103]** throw error when object scope is undefined
--   Throws **[Error][103]** throw error when paths is invalid or undefined
+-   Throws **[Error][104]** throw error when object scope is undefined
+-   Throws **[Error][104]** throw error when paths is invalid or undefined
 
 Returns **any** The property value
 
@@ -373,8 +381,8 @@ Set a deep property of an object using paths
 -   `ensure` **[boolean][99]** Create path if does not exists (optional, default `true`)
 
 
--   Throws **[Error][103]** throw error when object scope is invalid undefined
--   Throws **[Error][103]** throw error when paths is invalid or undefined
+-   Throws **[Error][104]** throw error when object scope is invalid undefined
+-   Throws **[Error][104]** throw error when paths is invalid or undefined
 
 Returns **any** The property value
 
@@ -388,8 +396,8 @@ Check deep object property existence using paths
 -   `path` **([String][101] \| [Array][98])** The path of the property to retrieve
 
 
--   Throws **[Error][103]** throw error when object scope is invalid undefined
--   Throws **[Error][103]** throw error when paths is invalid or undefined
+-   Throws **[Error][104]** throw error when object scope is invalid undefined
+-   Throws **[Error][104]** throw error when paths is invalid or undefined
 
 Returns **[boolean][99]** The property exists or not
 
@@ -406,8 +414,8 @@ If the value already exists, do nothing.
 -   `The` **any** default value to set
 
 
--   Throws **[Error][103]** throw error when object scope is invalid undefined
--   Throws **[Error][103]** throw error when paths is invalid or undefined
+-   Throws **[Error][104]** throw error when object scope is invalid undefined
+-   Throws **[Error][104]** throw error when paths is invalid or undefined
 
 Returns **any** The actual value for the given property
 
@@ -420,11 +428,11 @@ Push or replace a value in array.
 -   `obj` **[Object][100]** The object scope
 -   `path` **([String][101] \| [Array][98])** The path of the property to retrieve
 -   `value` **any** The value to push
--   `index` **[number][104]?** The index to replace (empty, push at the end)
+-   `index` **[number][105]?** The index to replace (empty, push at the end)
 
 
--   Throws **[Error][103]** throw error when object scope is invalid undefined
--   Throws **[Error][103]** throw error when paths is invalid or undefined
+-   Throws **[Error][104]** throw error when object scope is invalid undefined
+-   Throws **[Error][104]** throw error when paths is invalid or undefined
 
 Returns **[Array][98]** The modified array
 
@@ -444,8 +452,8 @@ Reset the value at the given path.
 -   `path` **([String][101] \| [Array][98])** The path of the property to retrieve
 
 
--   Throws **[Error][103]** throw error when object scope is invalid undefined
--   Throws **[Error][103]** throw error when paths is invalid or undefined
+-   Throws **[Error][104]** throw error when object scope is invalid undefined
+-   Throws **[Error][104]** throw error when paths is invalid or undefined
 
 Returns **any** The modified object
 
@@ -459,8 +467,8 @@ Remove a key from the parent path.
 -   `path` **([String][101] \| [Array][98])** The path of the property to retrieve
 
 
--   Throws **[Error][103]** throw error when object scope is invalid undefined
--   Throws **[Error][103]** throw error when paths is invalid or undefined
+-   Throws **[Error][104]** throw error when object scope is invalid undefined
+-   Throws **[Error][104]** throw error when paths is invalid or undefined
 
 Returns **any** The parent path object
 
@@ -490,7 +498,7 @@ Returns **[Function][97]** The new merge function.
 ## mix
 
 Mix a class with a mixin.
-Inspired by Justin Fagnani ([https://github.com/justinfagnani][105]).
+Inspired by Justin Fagnani ([https://github.com/justinfagnani][106]).
 
 **Parameters**
 
@@ -549,7 +557,7 @@ Create an Observable object for a set of data or an array.
 
 -   `data` **([Object][100] \| [Array][98])** The object to observe.
 
-Returns **[Proxy][106]** The observed object proxy.
+Returns **[Proxy][107]** The observed object proxy.
 
 ### reobserve
 
@@ -687,6 +695,8 @@ Returns **[Object][100]** The new instance.
 
 Polyfill registry for symbols.
 
+Type: [Array][98]
+
 ## SymbolPolyfill
 
 Polyfill for Symbol.
@@ -703,7 +713,7 @@ Create a symbolic key for objects's properties.
 
 -   `property` **[string][101]** The Symbol name.
 
-Returns **([Symbol][107] \| [Symbolic][108])** 
+Returns **([Symbol][108] \| [Symbolic][103])** 
 
 ### isSymbolic
 
@@ -711,7 +721,7 @@ Check if an instance is a Symbol.
 
 **Parameters**
 
--   `sym` **([Symbol][107] \| [Symbolic][108])** The symbol to check.
+-   `sym` **([Symbol][108] \| [Symbolic][103])** The symbol to check.
 
 Returns **[Boolean][99]** 
 
@@ -1225,16 +1235,16 @@ Returns **[Boolean][99]**
 
 [102]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Promise
 
-[103]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Error
+[103]: #symbolic
 
-[104]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number
+[104]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Error
 
-[105]: https://github.com/justinfagnani
+[105]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Number
 
-[106]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Proxy
+[106]: https://github.com/justinfagnani
 
-[107]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Symbol
+[107]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Proxy
 
-[108]: #symbolic
+[108]: https://developer.mozilla.org/docs/Web/JavaScript/Reference/Global_Objects/Symbol
 
 [109]: #url
