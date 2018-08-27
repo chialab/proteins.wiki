@@ -184,7 +184,7 @@ Join current Url with paths.
 
 **Parameters**
 
--   `paths` **...any** 
+-   `paths` **...[string][1]** A list of paths to join.
 
 Returns **[Url][5]** A new url instance.
 
@@ -274,8 +274,7 @@ If the value already exists, do nothing.
 
 -   `obj` **[Object][2]** The object scope
 -   `path` **([String][1] \| [Array][6])** The path of the property to retrieve
--   `value`  
--   `The` **any** default value to set
+-   `value` **any** The default value to set
 
 
 -   Throws **[Error][7]** throw error when object scope is invalid undefined
@@ -425,18 +424,6 @@ Check if falsy value.
 -   `obj` **any** The value to check.
 
 Returns **[Boolean][4]** 
-
-## registry
-
-Polyfill registry for symbols.
-
-## SymbolPolyfill
-
-Polyfill for Symbol.
-
-**Parameters**
-
--   `property` **[string][1]** The Symbol name.
 
 ## Symbolic
 
