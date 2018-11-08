@@ -6,7 +6,7 @@
 
 Parse and split an url in its components.
 
-**Parameters**
+#### Parameters
 
 -   `url` **[string][1]** The url to parse. (optional, default `''`)
 
@@ -16,7 +16,7 @@ Returns **[Object][2]** The url properties.
 
 Serialize an object in FormData format.
 
-**Parameters**
+#### Parameters
 
 -   `obj` **[Object][2]** The object to convert.
 -   `prefix` **[string][1]** The prefix to use in case of recursion.
@@ -28,7 +28,7 @@ Returns **[string][1]** An object to serialize.
 
 Unserialize a string in FormData format to an object.
 
-**Parameters**
+#### Parameters
 
 -   `str` **[string][1]** A search string to unserialize.
 
@@ -38,7 +38,7 @@ Returns **[object][2]** The unserialized object.
 
 Join url paths.
 
-**Parameters**
+#### Parameters
 
 -   `paths` **...[string][1]** A list of paths to join.
 
@@ -48,7 +48,7 @@ Returns **[string][1]** The final joint string.
 
 Resolve relative url path.
 
-**Parameters**
+#### Parameters
 
 -   `base` **[string][1]** The base path.
 -   `relative` **[string][1]** The relative path.
@@ -59,7 +59,7 @@ Returns **[string][1]** The rsolved path.
 
 Check if an url is absolute.
 
-**Parameters**
+#### Parameters
 
 -   `url` **[string][1]** The url to check.
 
@@ -69,7 +69,7 @@ Returns **[boolean][4]**
 
 Check if an url is a data url.
 
-**Parameters**
+#### Parameters
 
 -   `url` **[string][1]** The url to check.
 
@@ -79,7 +79,7 @@ Returns **[boolean][4]**
 
 Check if an url points to a local file.
 
-**Parameters**
+#### Parameters
 
 -   `url` **[string][1]** The url to check.
 
@@ -89,11 +89,11 @@ Returns **[boolean][4]**
 
 Search params interface for Url.
 
-**Parameters**
+#### Parameters
 
 -   `ref` **[Url][5]** The referenced Url instance.
 
-**Properties**
+#### Properties
 
 -   `url` **[Url][5]** The referenced Url.
 
@@ -119,7 +119,7 @@ Returns **[Array][6]** Entries list in format \[[key, value], [...]].
 
 Retrieve an entry.
 
-**Parameters**
+##### Parameters
 
 -   `name` **[string][1]** The entity name to get.
 
@@ -129,7 +129,7 @@ Returns **any** The entity value.
 
 Check if entity is defined.
 
-**Parameters**
+##### Parameters
 
 -   `name` **[string][1]** The entity name to check.
 
@@ -139,7 +139,7 @@ Returns **[Boolean][4]**
 
 Set an entry value.
 
-**Parameters**
+##### Parameters
 
 -   `name` **[string][1]** The entity name to set.
 -   `value` **any** The entity value to set
@@ -148,7 +148,7 @@ Set an entry value.
 
 Remove an entity from the search params.
 
-**Parameters**
+##### Parameters
 
 -   `name` **[string][1]** The entity name to remove.
 
@@ -160,12 +160,12 @@ Sort entities by keys names.
 
 Url helper class.
 
-**Parameters**
+#### Parameters
 
 -   `path` **[string][1]** The url to handle.
 -   `baseUrl` **[string][1]?** The optional base url.
 
-**Properties**
+#### Properties
 
 -   `searchParams` **SearchParams** The url query string interface.
 -   `href` **[string][1]** The full url string.
@@ -182,7 +182,7 @@ Url helper class.
 
 Join current Url with paths.
 
-**Parameters**
+##### Parameters
 
 -   `paths` **...[string][1]** A list of paths to join.
 
@@ -192,7 +192,7 @@ Returns **[Url][5]** A new url instance.
 
 Resolve a path relative to the current Url.
 
-**Parameters**
+##### Parameters
 
 -   `path` **[string][1]** The relative path.
 
@@ -222,7 +222,7 @@ Returns **[Boolean][4]**
 
 Get a deep property of an object using paths
 
-**Parameters**
+#### Parameters
 
 -   `obj` **[Object][2]** The object scope
 -   `path` **([String][1] \| [Array][6])** The path of the property to retrieve
@@ -237,7 +237,7 @@ Returns **any** The property value
 
 Set a deep property of an object using paths
 
-**Parameters**
+#### Parameters
 
 -   `obj` **[Object][2]** The object scope
 -   `path` **([String][1] \| [Array][6])** The path of the property to set
@@ -254,7 +254,7 @@ Returns **any** The property value
 
 Check deep object property existence using paths
 
-**Parameters**
+#### Parameters
 
 -   `obj` **[Object][2]** The object scope
 -   `path` **([String][1] \| [Array][6])** The path of the property to retrieve
@@ -270,7 +270,7 @@ Returns **[boolean][4]** The property exists or not
 Ensure the existance of a value for the given path.
 If the value already exists, do nothing.
 
-**Parameters**
+#### Parameters
 
 -   `obj` **[Object][2]** The object scope
 -   `path` **([String][1] \| [Array][6])** The path of the property to retrieve
@@ -286,7 +286,7 @@ Returns **any** The actual value for the given property
 
 Push or insert a value in array.
 
-**Parameters**
+#### Parameters
 
 -   `obj` **[Object][2]** The object scope
 -   `path` **([String][1] \| [Array][6])** The path of the property to retrieve
@@ -309,7 +309,7 @@ Reset the value at the given path.
 -   Number → reset to 0
 -   any → reset to null
 
-**Parameters**
+#### Parameters
 
 -   `obj` **[Object][2]** The object scope
 -   `path` **([String][1] \| [Array][6])** The path of the property to retrieve
@@ -324,7 +324,7 @@ Returns **any** The modified object
 
 Remove a key from the parent path.
 
-**Parameters**
+#### Parameters
 
 -   `obj` **[Object][2]** The object scope
 -   `path` **([String][1] \| [Array][6])** The path of the property to retrieve
@@ -339,7 +339,7 @@ Returns **any** The parent path object
 
 Check if a value is a function.
 
-**Parameters**
+### Parameters
 
 -   `obj` **any** The value to check.
 
@@ -349,7 +349,7 @@ Returns **[Boolean][4]**
 
 Check if a value is a string.
 
-**Parameters**
+### Parameters
 
 -   `obj` **any** The value to check.
 
@@ -359,7 +359,7 @@ Returns **[Boolean][4]**
 
 Check if a value is a number.
 
-**Parameters**
+### Parameters
 
 -   `obj` **any** The value to check.
 
@@ -369,7 +369,7 @@ Returns **[Boolean][4]**
 
 Check if a value is a bool.
 
-**Parameters**
+### Parameters
 
 -   `obj` **any** The value to check.
 
@@ -379,7 +379,7 @@ Returns **[Boolean][4]**
 
 Check if a value is a date.
 
-**Parameters**
+### Parameters
 
 -   `obj` **any** The value to check.
 
@@ -389,7 +389,7 @@ Returns **[Boolean][4]**
 
 Check if a value is an object.
 
-**Parameters**
+### Parameters
 
 -   `obj` **any** The value to check.
 
@@ -399,7 +399,7 @@ Returns **[Boolean][4]**
 
 Check if a value is undefined.
 
-**Parameters**
+### Parameters
 
 -   `obj` **any** The value to check.
 
@@ -409,7 +409,7 @@ Returns **[Boolean][4]**
 
 Check if a value is an array.
 
-**Parameters**
+### Parameters
 
 -   `obj` **any** The value to check.
 
@@ -419,7 +419,7 @@ Returns **[Boolean][4]**
 
 Check if falsy value.
 
-**Parameters**
+### Parameters
 
 -   `obj` **any** The value to check.
 
@@ -429,7 +429,7 @@ Returns **[Boolean][4]**
 
 Create a symbolic key for objects's properties.
 
-**Parameters**
+### Parameters
 
 -   `property` **[string][1]** The Symbol name.
 
@@ -439,7 +439,7 @@ Returns **([Symbol][9] \| [Symbolic][10])**
 
 Check if an instance is a Symbol.
 
-**Parameters**
+#### Parameters
 
 -   `sym` **([Symbol][9] \| [Symbolic][10])** The symbol to check.
 
