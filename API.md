@@ -2402,7 +2402,7 @@ Retrieve prototype of an object.
 
 <details>
 <summary>
-<code>(Ctr: any): any</code>
+<code>(obj: any): any</code>
 </summary><br />
 
 
@@ -2418,7 +2418,7 @@ Retrieve prototype of an object.
     </thead>
     <tbody>
         <tr>
-            <td>Ctr</td>
+            <td>obj</td>
             <td><code>any</code></td>
             <td align="center"></td>
             <td>The object to analyze.</td>
@@ -2471,7 +2471,7 @@ Set prototype to an object.
             <td>obj</td>
             <td><code>any</code></td>
             <td align="center"></td>
-            <td></td></tr>
+            <td>The object to update.</td></tr>
 <tr>
             <td>proto</td>
             <td><code>any</code></td>
