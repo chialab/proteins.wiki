@@ -2997,7 +2997,7 @@ Clone an object.
 
 <details>
 <summary>
-<code>(obj: any, callback?: Function, useStrict?: boolean, cache?: WeakMap&lt;any, any&gt;): any</code>
+<code>(obj: any, callback?: Function, cache?: WeakMap&lt;any, any&gt;): any</code>
 </summary><br />
 
 
@@ -3022,11 +3022,6 @@ Clone an object.
             <td><code>Function</code></td>
             <td align="center">✓</td>
             <td>A modifier function for each property.</td></tr>
-<tr>
-            <td>useStrict</td>
-            <td><code>boolean</code></td>
-            <td align="center">✓</td>
-            <td>Should preserve frozen and sealed objects.</td></tr>
 <tr>
             <td>cache</td>
             <td><code>WeakMap&lt;any, any&gt;</code></td>
