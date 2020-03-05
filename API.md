@@ -153,7 +153,7 @@ Get a deep property of an object using paths
 
 <details>
 <summary>
-<code>(obj: any, path: string|any[]): any</code>
+<code>(obj: any, path: string|any[], defaultValue: any): any</code>
 </summary><br />
 
 
@@ -177,7 +177,12 @@ Get a deep property of an object using paths
             <td>path</td>
             <td><code>string|any[]</code></td>
             <td align="center"></td>
-            <td>The path of the property to retrieve</td>
+            <td>The path of the property to retrieve</td></tr>
+<tr>
+            <td>defaultValue</td>
+            <td><code>any</code></td>
+            <td align="center"></td>
+            <td>The default value returned if path was not found. Default is undefined.</td>
         </tr>
     </tbody>
 </table>
@@ -2750,36 +2755,6 @@ A Mixin helper class.
 
 
 <strong>Methods</strong>
-
-<strong><code>method</code>  constructor</strong>
-
-
-
-<p>
-
-Create a mixable class.
-
-</p>
-
-<details>
-<summary>
-<code>()</code>
-</summary><br />
-
-
-
-
-
-
-
-<br />
-</details>
-
-
-
-
-
-<br />
 
 <strong id="with"><code>method</code>  with</strong>
 
