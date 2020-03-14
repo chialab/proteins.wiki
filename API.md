@@ -1,3 +1,5 @@
+# API Reference
+
 
 
 **Namespaces**
@@ -12,7 +14,7 @@
 
 **Methods**
 
-<a href="#isfunction">isFunction</a>, <a href="#has">has</a>, <a href="#clone">clone</a>, <a href="#merge">merge</a>, <a href="#equivalent">equivalent</a>, <a href="#mix">mix</a>, <a href="#symbolic">Symbolic</a>, <a href="#isstring">isString</a>, <a href="#isnumber">isNumber</a>, <a href="#isboolean">isBoolean</a>, <a href="#isdate">isDate</a>, <a href="#isobject">isObject</a>, <a href="#isundefined">isUndefined</a>, <a href="#isarray">isArray</a>, <a href="#isfalsy">isFalsy</a>, <a href="#on">on</a>, <a href="#off">off</a>, <a href="#trigger">trigger</a>
+<a href="#has">has</a>, <a href="#symbolic">Symbolic</a>, <a href="#clone">clone</a>, <a href="#merge">merge</a>, <a href="#equivalent">equivalent</a>, <a href="#mix">mix</a>, <a href="#isfunction">isFunction</a>, <a href="#isstring">isString</a>, <a href="#isnumber">isNumber</a>, <a href="#isboolean">isBoolean</a>, <a href="#isdate">isDate</a>, <a href="#isobject">isObject</a>, <a href="#isundefined">isUndefined</a>, <a href="#isarray">isArray</a>, <a href="#isfalsy">isFalsy</a>, <a href="#on">on</a>, <a href="#off">off</a>, <a href="#trigger">trigger</a>
 
 
 
@@ -2859,54 +2861,6 @@ Check if the SuperClass has been already mixed with a mixin function.
 
 <hr />
 
-<strong id="isfunction"><code>method</code>  isFunction</strong>
-
-
-
-<p>
-
-Check if a value is a function.
-
-</p>
-
-<details>
-<summary>
-<code>(obj: any): boolean</code>
-</summary><br />
-
-
-
-<strong>Params</strong>
-
-<table>
-    <thead>
-        <th align="left">Name</th>
-        <th align="left">Type</th>
-        <th align="center">Optional</th>
-        <th align="left">Description</th>
-    </thead>
-    <tbody>
-        <tr>
-            <td>obj</td>
-            <td><code>any</code></td>
-            <td align="center"></td>
-            <td>The value to check.</td>
-        </tr>
-    </tbody>
-</table>
-
-<strong>Returns</strong>: <code>boolean</code> 
-
-<br />
-</details>
-
-
-
-
-
-
-<hr />
-
 <strong id="has"><code>method</code>  has</strong>
 
 
@@ -2949,6 +2903,54 @@ Exec Object.prototype.hasOwnProperty against an object.
 </table>
 
 <strong>Returns</strong>: <code>boolean</code> 
+
+<br />
+</details>
+
+
+
+
+
+
+<hr />
+
+<strong id="symbolic"><code>method</code>  Symbolic</strong>
+
+
+
+<p>
+
+Create a symbolic key for objects's properties.
+
+</p>
+
+<details>
+<summary>
+<code>(property: string): Symbol|<a href="#symbolic">Symbolic</a></code>
+</summary><br />
+
+
+
+<strong>Params</strong>
+
+<table>
+    <thead>
+        <th align="left">Name</th>
+        <th align="left">Type</th>
+        <th align="center">Optional</th>
+        <th align="left">Description</th>
+    </thead>
+    <tbody>
+        <tr>
+            <td>property</td>
+            <td><code>string</code></td>
+            <td align="center"></td>
+            <td>The Symbol name.</td>
+        </tr>
+    </tbody>
+</table>
+
+<strong>Returns</strong>: <code>Symbol|<a href="#symbolic">Symbolic</a></code> 
 
 <br />
 </details>
@@ -3173,19 +3175,19 @@ Inspired by Justin Fagnani (https://github.com/justinfagnani).
 
 <hr />
 
-<strong id="symbolic"><code>method</code>  Symbolic</strong>
+<strong id="isfunction"><code>method</code>  isFunction</strong>
 
 
 
 <p>
 
-Create a symbolic key for objects's properties.
+Check if a value is a function.
 
 </p>
 
 <details>
 <summary>
-<code>(property: string): Symbol|<a href="#symbolic">Symbolic</a></code>
+<code>(obj: any): boolean</code>
 </summary><br />
 
 
@@ -3201,15 +3203,15 @@ Create a symbolic key for objects's properties.
     </thead>
     <tbody>
         <tr>
-            <td>property</td>
-            <td><code>string</code></td>
+            <td>obj</td>
+            <td><code>any</code></td>
             <td align="center"></td>
-            <td>The Symbol name.</td>
+            <td>The value to check.</td>
         </tr>
     </tbody>
 </table>
 
-<strong>Returns</strong>: <code>Symbol|<a href="#symbolic">Symbolic</a></code> 
+<strong>Returns</strong>: <code>boolean</code> 
 
 <br />
 </details>
